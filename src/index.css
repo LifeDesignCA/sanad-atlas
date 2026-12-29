@@ -1,0 +1,139 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="astrolabe"] {
+  --bg-canvas: #080e1e;
+  --bg-surface: #0f1830;
+  --bg-elevated: #15213f;
+  --bg-subtle: rgba(255, 255, 255, 0.04);
+  --border-subtle: rgba(148, 163, 184, 0.16);
+  --border-gold: rgba(230, 184, 76, 0.38);
+  --text-primary: #f1f5f9;
+  --text-secondary: #a8b6cf;
+  --text-muted: #7282a1;
+  --accent-gold: #e6b84c;
+  --accent-gold-strong: #f6cf70;
+  --accent-teal: #14b8a6;
+  --parchment-bg: #faf5e8;
+  --parchment-border: #e2d4b4;
+  --parchment-ink: #1e1912;
+  --parchment-sanad: #6b5835;
+  --warn-bg: rgba(245, 158, 11, 0.13);
+  --warn-border: rgba(245, 158, 11, 0.42);
+  --warn-text: #fde68a;
+  --canvas-bg: #060b18;
+  --canvas-ring: rgba(230, 184, 76, 0.12);
+}
+
+[data-theme="parchment"] {
+  --bg-canvas: #f6f1e5;
+  --bg-surface: #fffdf7;
+  --bg-elevated: #f1ead8;
+  --bg-subtle: rgba(30, 25, 18, 0.045);
+  --border-subtle: rgba(120, 98, 60, 0.2);
+  --border-gold: rgba(180, 123, 27, 0.42);
+  --text-primary: #1a1712;
+  --text-secondary: #4c4335;
+  --text-muted: #786c58;
+  --accent-gold: #b47b1b;
+  --accent-gold-strong: #925f0f;
+  --accent-teal: #0f766e;
+  --parchment-bg: #fffdf6;
+  --parchment-border: #d9c8a5;
+  --parchment-ink: #18140e;
+  --parchment-sanad: #715931;
+  --warn-bg: #fef3c7;
+  --warn-border: #d97706;
+  --warn-text: #78350f;
+  --canvas-bg: #efe8d8;
+  --canvas-ring: rgba(146, 95, 15, 0.16);
+}
+
+[data-theme="emerald"] {
+  --bg-canvas: #051614;
+  --bg-surface: #0a221f;
+  --bg-elevated: #10302c;
+  --bg-subtle: rgba(255, 255, 255, 0.045);
+  --border-subtle: rgba(94, 234, 212, 0.14);
+  --border-gold: rgba(230, 184, 76, 0.36);
+  --text-primary: #ecfdf5;
+  --text-secondary: #99c4bc;
+  --text-muted: #5d8f86;
+  --accent-gold: #e5b952;
+  --accent-gold-strong: #f6d47d;
+  --accent-teal: #2dd4bf;
+  --parchment-bg: #f9f5e8;
+  --parchment-border: #dcd0b0;
+  --parchment-ink: #1a1712;
+  --parchment-sanad: #675534;
+  --warn-bg: rgba(245, 158, 11, 0.15);
+  --warn-border: rgba(245, 158, 11, 0.45);
+  --warn-text: #fde68a;
+  --canvas-bg: #03100e;
+  --canvas-ring: rgba(229, 185, 82, 0.13);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+
+.font-arabic-classical {
+  font-family: "Amiri", "Traditional Arabic", Georgia, serif;
+  line-height: 2.05;
+}
+
+.font-display {
+  font-family: "Cormorant Garamond", "Amiri", Georgia, serif;
+}
+
+.surface-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+}
+
+.elevated-card {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+}
+
+.parchment-card {
+  background: var(--parchment-bg);
+  border: 1px solid var(--parchment-border);
+  color: var(--parchment-ink);
+  box-shadow: 0 10px 30px -12px rgba(0, 0, 0, 0.25);
+}
+
+.geometric-bg {
+  background-image:
+    radial-gradient(circle at 20% 0%, rgba(230, 184, 76, 0.11), transparent 42%),
+    radial-gradient(circle at 85% 15%, rgba(20, 184, 166, 0.08), transparent 45%),
+    radial-gradient(rgba(230, 184, 76, 0.06) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 28px 28px;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.28);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(230, 184, 76, 0.5);
+}

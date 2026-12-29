@@ -1,0 +1,812 @@
+{
+  "totalRawNarrators": 18298,
+  "narratorsCount": 10091,
+  "edgesCount": 107329,
+  "citiesCount": 41,
+  "chronologicalFlagsCount": 1448,
+  "chronologicalSample": [
+    {
+      "teacherId": 522,
+      "studentId": 4,
+      "teacherDeath": 147,
+      "studentDeath": 125,
+      "gap": -22
+    },
+    {
+      "teacherId": 422,
+      "studentId": 4,
+      "teacherDeath": 168,
+      "studentDeath": 125,
+      "gap": -43
+    },
+    {
+      "teacherId": 6940,
+      "studentId": 4,
+      "teacherDeath": 136,
+      "studentDeath": 125,
+      "gap": -11
+    },
+    {
+      "teacherId": 3767,
+      "studentId": 4,
+      "teacherDeath": 141,
+      "studentDeath": 125,
+      "gap": -16
+    },
+    {
+      "teacherId": 199,
+      "studentId": 4,
+      "teacherDeath": 144,
+      "studentDeath": 125,
+      "gap": -19
+    },
+    {
+      "teacherId": 2212,
+      "studentId": 4,
+      "teacherDeath": 161,
+      "studentDeath": 125,
+      "gap": -36
+    },
+    {
+      "teacherId": 560,
+      "studentId": 10,
+      "teacherDeath": 241,
+      "studentDeath": 403,
+      "gap": 162
+    },
+    {
+      "teacherId": 846,
+      "studentId": 10,
+      "teacherDeath": 241,
+      "studentDeath": 403,
+      "gap": 162
+    },
+    {
+      "teacherId": 1662,
+      "studentId": 10,
+      "teacherDeath": 242,
+      "studentDeath": 403,
+      "gap": 161
+    },
+    {
+      "teacherId": 7038,
+      "studentId": 10,
+      "teacherDeath": 71,
+      "studentDeath": 403,
+      "gap": 332
+    },
+    {
+      "teacherId": 5111,
+      "studentId": 10,
+      "teacherDeath": 270,
+      "studentDeath": 403,
+      "gap": 133
+    },
+    {
+      "teacherId": 467,
+      "studentId": 10,
+      "teacherDeath": 147,
+      "studentDeath": 403,
+      "gap": 256
+    },
+    {
+      "teacherId": 501,
+      "studentId": 10,
+      "teacherDeath": 271,
+      "studentDeath": 403,
+      "gap": 132
+    },
+    {
+      "teacherId": 1655,
+      "studentId": 10,
+      "teacherDeath": 174,
+      "studentDeath": 403,
+      "gap": 229
+    },
+    {
+      "teacherId": 4,
+      "studentId": 10,
+      "teacherDeath": 125,
+      "studentDeath": 403,
+      "gap": 278
+    },
+    {
+      "teacherId": 3605,
+      "studentId": 10,
+      "teacherDeath": 121,
+      "studentDeath": 403,
+      "gap": 282
+    },
+    {
+      "teacherId": 5247,
+      "studentId": 10,
+      "teacherDeath": 241,
+      "studentDeath": 403,
+      "gap": 162
+    },
+    {
+      "teacherId": 5581,
+      "studentId": 10,
+      "teacherDeath": 475,
+      "studentDeath": 403,
+      "gap": -72
+    },
+    {
+      "teacherId": 1474,
+      "studentId": 23,
+      "teacherDeath": 144,
+      "studentDeath": 133,
+      "gap": -11
+    },
+    {
+      "teacherId": 88,
+      "studentId": 23,
+      "teacherDeath": 145,
+      "studentDeath": 133,
+      "gap": -12
+    },
+    {
+      "teacherId": 276,
+      "studentId": 26,
+      "teacherDeath": 31,
+      "studentDeath": 194,
+      "gap": 163
+    },
+    {
+      "teacherId": 30,
+      "studentId": 26,
+      "teacherDeath": 212,
+      "studentDeath": 194,
+      "gap": -18
+    },
+    {
+      "teacherId": 368,
+      "studentId": 30,
+      "teacherDeath": 63,
+      "studentDeath": 212,
+      "gap": 149
+    },
+    {
+      "teacherId": 2183,
+      "studentId": 34,
+      "teacherDeath": 270,
+      "studentDeath": 458,
+      "gap": 188
+    },
+    {
+      "teacherId": 278,
+      "studentId": 34,
+      "teacherDeath": 311,
+      "studentDeath": 458,
+      "gap": 147
+    },
+    {
+      "teacherId": 7071,
+      "studentId": 34,
+      "teacherDeath": 308,
+      "studentDeath": 458,
+      "gap": 150
+    },
+    {
+      "teacherId": 6714,
+      "studentId": 34,
+      "teacherDeath": 487,
+      "studentDeath": 458,
+      "gap": -29
+    },
+    {
+      "teacherId": 1371,
+      "studentId": 40,
+      "teacherDeath": 250,
+      "studentDeath": 152,
+      "gap": -98
+    },
+    {
+      "teacherId": 1956,
+      "studentId": 40,
+      "teacherDeath": 178,
+      "studentDeath": 152,
+      "gap": -26
+    },
+    {
+      "teacherId": 422,
+      "studentId": 40,
+      "teacherDeath": 168,
+      "studentDeath": 152,
+      "gap": -16
+    },
+    {
+      "teacherId": 4139,
+      "studentId": 40,
+      "teacherDeath": 176,
+      "studentDeath": 152,
+      "gap": -24
+    },
+    {
+      "teacherId": 192,
+      "studentId": 40,
+      "teacherDeath": 197,
+      "studentDeath": 152,
+      "gap": -45
+    },
+    {
+      "teacherId": 9158,
+      "studentId": 40,
+      "teacherDeath": 245,
+      "studentDeath": 152,
+      "gap": -93
+    },
+    {
+      "teacherId": 559,
+      "studentId": 40,
+      "teacherDeath": 13,
+      "studentDeath": 152,
+      "gap": 139
+    },
+    {
+      "teacherId": 1210,
+      "studentId": 40,
+      "teacherDeath": 171,
+      "studentDeath": 152,
+      "gap": -19
+    },
+    {
+      "teacherId": 281,
+      "studentId": 40,
+      "teacherDeath": 170,
+      "studentDeath": 152,
+      "gap": -18
+    },
+    {
+      "teacherId": 664,
+      "studentId": 40,
+      "teacherDeath": 178,
+      "studentDeath": 152,
+      "gap": -26
+    },
+    {
+      "teacherId": 601,
+      "studentId": 40,
+      "teacherDeath": 17,
+      "studentDeath": 152,
+      "gap": 135
+    },
+    {
+      "teacherId": 502,
+      "studentId": 40,
+      "teacherDeath": 209,
+      "studentDeath": 152,
+      "gap": -57
+    },
+    {
+      "teacherId": 1059,
+      "studentId": 40,
+      "teacherDeath": 185,
+      "studentDeath": 152,
+      "gap": -33
+    }
+  ],
+  "imamIds": {
+    "bukhari": 336,
+    "muslim": 618,
+    "abudawud": 74,
+    "tirmidhi": 297,
+    "nasai": 134,
+    "ibnmajah": 514,
+    "malik": 664,
+    "ahmad": 353
+  },
+  "gradeCounts": {
+    "unclassified": 2198,
+    "thiqa": 2288,
+    "daif": 647,
+    "saduq": 1797,
+    "companion": 805,
+    "maqbul": 1393,
+    "matruk": 142,
+    "majhul": 821
+  },
+  "tabaqaCounts": {
+    "0": 792,
+    "1": 805,
+    "2": 292,
+    "3": 1227,
+    "4": 663,
+    "5": 458,
+    "6": 1169,
+    "7": 1037,
+    "8": 549,
+    "9": 634,
+    "10": 1026,
+    "11": 652,
+    "12": 787
+  },
+  "topCompanions": [
+    {
+      "id": 165,
+      "n": "عمر بن الخطاب",
+      "students": 723,
+      "dy": 23
+    },
+    {
+      "id": 106,
+      "n": "أبو هريرة الدوسي",
+      "students": 589,
+      "dy": 57
+    },
+    {
+      "id": 120,
+      "n": "عبد الله بن عمر",
+      "students": 586,
+      "dy": 72
+    },
+    {
+      "id": 187,
+      "n": "علي بن أبي طالب",
+      "students": 569,
+      "dy": 40
+    },
+    {
+      "id": 48,
+      "n": "عبد الله بن عباس",
+      "students": 490,
+      "dy": 65
+    },
+    {
+      "id": 8,
+      "n": "أنس بن مالك",
+      "students": 450,
+      "dy": 90
+    },
+    {
+      "id": 342,
+      "n": "عائشة أم المؤمنين",
+      "students": 443,
+      "dy": 57
+    },
+    {
+      "id": 529,
+      "n": "عبد الله بن مسعود",
+      "students": 356,
+      "dy": 28
+    },
+    {
+      "id": 368,
+      "n": "عبد الله بن عمرو بن",
+      "students": 281,
+      "dy": 63
+    },
+    {
+      "id": 567,
+      "n": "عثمان بن عفان بن أبي (ذو النورين)",
+      "students": 264,
+      "dy": 35
+    },
+    {
+      "id": 181,
+      "n": "سعد بن مالك بن سنان (أبو سعيد)",
+      "students": 234,
+      "dy": 63
+    },
+    {
+      "id": 195,
+      "n": "جابر بن عبد الله بن",
+      "students": 189,
+      "dy": 68
+    },
+    {
+      "id": 603,
+      "n": "هند بنت أبي أمية (أم سلمة)",
+      "students": 184,
+      "dy": null
+    },
+    {
+      "id": 397,
+      "n": "معاوية بن أبي سفيان",
+      "students": 178,
+      "dy": 60
+    },
+    {
+      "id": 164,
+      "n": "حذيفة بن اليمان",
+      "students": 175,
+      "dy": 36
+    },
+    {
+      "id": 276,
+      "n": "أبو ذر",
+      "students": 172,
+      "dy": 31
+    },
+    {
+      "id": 498,
+      "n": "سعد بن أبي وقاص واسمه",
+      "students": 168,
+      "dy": 50
+    },
+    {
+      "id": 601,
+      "n": "معاذ بن جبل بن عمرو",
+      "students": 168,
+      "dy": 17
+    },
+    {
+      "id": 1907,
+      "n": "عويمر بن مالك (أبو الدرداء)",
+      "students": 168,
+      "dy": 32
+    },
+    {
+      "id": 638,
+      "n": "زيد بن ثابت بن الضحاك",
+      "students": 158,
+      "dy": 45
+    }
+  ],
+  "topNarrators": [
+    {
+      "id": 209,
+      "n": "الحسن البصري",
+      "students": 376,
+      "dy": 110,
+      "g": "thiqa"
+    },
+    {
+      "id": 1990,
+      "n": "عطاء بن أبي رباح",
+      "students": 374,
+      "dy": 112,
+      "g": "thiqa"
+    },
+    {
+      "id": 192,
+      "n": "سفيان بن عيينة",
+      "students": 366,
+      "dy": 197,
+      "g": "thiqa"
+    },
+    {
+      "id": 434,
+      "n": "سفيان الثوري",
+      "students": 319,
+      "dy": 159,
+      "g": "thiqa"
+    },
+    {
+      "id": 713,
+      "n": "نافع",
+      "students": 315,
+      "dy": null,
+      "g": "thiqa"
+    },
+    {
+      "id": 569,
+      "n": "ابن شهاب الزهري",
+      "students": 312,
+      "dy": 123,
+      "g": "thiqa"
+    },
+    {
+      "id": 173,
+      "n": "هشام بن عروة بن الزبير",
+      "students": 283,
+      "dy": 145,
+      "g": "thiqa"
+    },
+    {
+      "id": 1074,
+      "n": "عامر بن شراحيل",
+      "students": 282,
+      "dy": 103,
+      "g": "thiqa"
+    },
+    {
+      "id": 536,
+      "n": "سعيد بن جبير بن هشام",
+      "students": 281,
+      "dy": 95,
+      "g": "thiqa"
+    },
+    {
+      "id": 606,
+      "n": "عكرمة",
+      "students": 278,
+      "dy": 104,
+      "g": "thiqa"
+    },
+    {
+      "id": 467,
+      "n": "سليمان بن مهران",
+      "students": 263,
+      "dy": 147,
+      "g": "thiqa"
+    },
+    {
+      "id": 905,
+      "n": "شعبة بن الحجاج بن الورد",
+      "students": 262,
+      "dy": 160,
+      "g": "thiqa"
+    },
+    {
+      "id": 42,
+      "n": "سعيد بن المسيب بن حزن",
+      "students": 259,
+      "dy": 87,
+      "g": "unclassified"
+    },
+    {
+      "id": 43,
+      "n": "عمر بن عبد العزيز بن",
+      "students": 249,
+      "dy": 99,
+      "g": "unclassified"
+    },
+    {
+      "id": 559,
+      "n": "عبد الله بن أبي قحافة",
+      "students": 234,
+      "dy": 13,
+      "g": "unclassified"
+    },
+    {
+      "id": 888,
+      "n": "مجاهد بن جبر",
+      "students": 232,
+      "dy": 100,
+      "g": "thiqa"
+    },
+    {
+      "id": 110,
+      "n": "عبد الملك بن عبد العزيز",
+      "students": 223,
+      "dy": 149,
+      "g": "thiqa"
+    },
+    {
+      "id": 670,
+      "n": "يزيد بن هارون بن زاذي",
+      "students": 216,
+      "dy": 206,
+      "g": "thiqa"
+    },
+    {
+      "id": 51,
+      "n": "عمرو بن عبد الله بن عبيد (أبو إسحاق)",
+      "students": 202,
+      "dy": 126,
+      "g": "thiqa"
+    },
+    {
+      "id": 1314,
+      "n": "إبراهيم بن يزيد بن قيس",
+      "students": 199,
+      "dy": 94,
+      "g": "thiqa"
+    }
+  ],
+  "topByTeachers": [
+    {
+      "id": 434,
+      "n": "سفيان الثوري",
+      "teachers": 564,
+      "dy": 159,
+      "g": "thiqa"
+    },
+    {
+      "id": 196,
+      "n": "أحمد بن عمرو بن عبد الخالق (البزار)",
+      "teachers": 464,
+      "dy": 291,
+      "g": "unclassified"
+    },
+    {
+      "id": 147,
+      "n": "وكيع بن الجراح بن مليح",
+      "teachers": 460,
+      "dy": null,
+      "g": "thiqa"
+    },
+    {
+      "id": 905,
+      "n": "شعبة بن الحجاج بن الورد",
+      "teachers": 438,
+      "dy": 160,
+      "g": "thiqa"
+    },
+    {
+      "id": 202,
+      "n": "سليمان بن أحمد بن أيوب",
+      "teachers": 427,
+      "dy": 360,
+      "g": "unclassified"
+    },
+    {
+      "id": 74,
+      "n": "الإمام أبو داود",
+      "teachers": 426,
+      "dy": 275,
+      "g": "thiqa"
+    },
+    {
+      "id": 134,
+      "n": "الإمام النسائي",
+      "teachers": 409,
+      "dy": 302,
+      "g": "thiqa"
+    },
+    {
+      "id": 110,
+      "n": "عبد الملك بن عبد العزيز",
+      "teachers": 390,
+      "dy": 149,
+      "g": "thiqa"
+    },
+    {
+      "id": 192,
+      "n": "سفيان بن عيينة",
+      "teachers": 358,
+      "dy": 197,
+      "g": "thiqa"
+    },
+    {
+      "id": 336,
+      "n": "الإمام البخاري",
+      "teachers": 352,
+      "dy": 256,
+      "g": "thiqa"
+    },
+    {
+      "id": 353,
+      "n": "الإمام أحمد بن حنبل",
+      "teachers": 341,
+      "dy": 241,
+      "g": "thiqa"
+    },
+    {
+      "id": 569,
+      "n": "ابن شهاب الزهري",
+      "teachers": 334,
+      "dy": 123,
+      "g": "thiqa"
+    },
+    {
+      "id": 514,
+      "n": "الإمام ابن ماجه",
+      "teachers": 303,
+      "dy": 273,
+      "g": "thiqa"
+    },
+    {
+      "id": 179,
+      "n": "عبد الله بن المبارك بن واضح",
+      "teachers": 293,
+      "dy": 181,
+      "g": "thiqa"
+    },
+    {
+      "id": 748,
+      "n": "عبد الله بن محمد بن",
+      "teachers": 288,
+      "dy": 235,
+      "g": "thiqa"
+    },
+    {
+      "id": 51,
+      "n": "عمرو بن عبد الله بن عبيد (أبو إسحاق)",
+      "teachers": 287,
+      "dy": 126,
+      "g": "thiqa"
+    },
+    {
+      "id": 167,
+      "n": "محمد بن عبد الله بن سليمان (مطين)",
+      "teachers": 280,
+      "dy": 297,
+      "g": "unclassified"
+    },
+    {
+      "id": 462,
+      "n": "أحمد بن علي بن المثنى",
+      "teachers": 278,
+      "dy": 307,
+      "g": "unclassified"
+    },
+    {
+      "id": 300,
+      "n": "محمد بن إسحاق بن يسار",
+      "teachers": 276,
+      "dy": 151,
+      "g": "saduq"
+    },
+    {
+      "id": 40,
+      "n": "معمر بن راشد",
+      "teachers": 272,
+      "dy": 152,
+      "g": "thiqa"
+    }
+  ],
+  "booksSummary": [
+    {
+      "id": "bukhari",
+      "ar": "صحيح البخاري",
+      "fr": "Sahih al-Bukhari",
+      "en": "Sahih al-Bukhari",
+      "authorAr": "الإمام البخاري",
+      "death": 256,
+      "approxCount": 7563,
+      "imamId": 336
+    },
+    {
+      "id": "muslim",
+      "ar": "صحيح مسلم",
+      "fr": "Sahih Muslim",
+      "en": "Sahih Muslim",
+      "authorAr": "الإمام مسلم",
+      "death": 261,
+      "approxCount": 7563,
+      "imamId": 618
+    },
+    {
+      "id": "abudawud",
+      "ar": "سنن أبي داود",
+      "fr": "Sunan Abi Dawud",
+      "en": "Sunan Abi Dawud",
+      "authorAr": "الإمام أبو داود",
+      "death": 275,
+      "approxCount": 5274,
+      "imamId": 74
+    },
+    {
+      "id": "tirmidhi",
+      "ar": "جامع الترمذي",
+      "fr": "Jami at-Tirmidhi",
+      "en": "Jami at-Tirmidhi",
+      "authorAr": "الإمام الترمذي",
+      "death": 279,
+      "approxCount": 3956,
+      "imamId": 297
+    },
+    {
+      "id": "nasai",
+      "ar": "سنن النسائي",
+      "fr": "Sunan an-Nasa'i",
+      "en": "Sunan an-Nasa'i",
+      "authorAr": "الإمام النسائي",
+      "death": 303,
+      "approxCount": 5758,
+      "imamId": 134
+    },
+    {
+      "id": "ibnmajah",
+      "ar": "سنن ابن ماجه",
+      "fr": "Sunan Ibn Majah",
+      "en": "Sunan Ibn Majah",
+      "authorAr": "الإمام ابن ماجه",
+      "death": 273,
+      "approxCount": 4341,
+      "imamId": 514
+    },
+    {
+      "id": "malik",
+      "ar": "موطأ مالك",
+      "fr": "Muwatta Malik",
+      "en": "Muwatta Malik",
+      "authorAr": "الإمام مالك بن أنس",
+      "death": 179,
+      "approxCount": 1858,
+      "imamId": 664
+    },
+    {
+      "id": "nawawi",
+      "ar": "الأربعون النووية",
+      "fr": "Les 40 Hadiths d'An-Nawawi",
+      "en": "Forty Hadith of an-Nawawi",
+      "authorAr": "الإمام النووي",
+      "death": 676,
+      "approxCount": 42,
+      "imamId": null
+    }
+  ]
+}

@@ -1,0 +1,580 @@
+[
+  {
+    "id": "china-knowledge",
+    "status": "fabricated",
+    "ar": "اطلبوا العلم ولو بالصين",
+    "fr": "Cherchez la science jusqu'en Chine.",
+    "en": "Seek knowledge even as far as China.",
+    "keywords": ["الصين", "اطلبوا العلم", "chine", "china", "science", "knowledge"],
+    "verdict": {
+      "ar": "باطل / موضوع (لا يصح مرفوعًا)",
+      "fr": "Inventé / Très faible (non authentique)",
+      "en": "Fabricated / Baseless as a Prophetic Hadith"
+    },
+    "scholars": [
+      {
+        "name": { "ar": "ابن الجوزي", "fr": "Ibn al-Jawzi", "en": "Ibn al-Jawzi" },
+        "source": { "ar": "الموضوعات (١/٢١٥)", "fr": "Al-Mawdu'at (1/215)", "en": "Al-Mawdu'at (1/215)" },
+        "quote": {
+          "ar": "نقل عن ابن حبان قوله: باطل لا أصل له.",
+          "fr": "Cite Ibn Hibban : « C'est un récit infondé qui n'a aucune origine authentique. »",
+          "en": "Quotes Ibn Hibban: 'It is baseless and has no authentic foundation.'"
+        }
+      },
+      {
+        "name": { "ar": "الشوكاني", "fr": "Al-Shawkani", "en": "Al-Shawkani" },
+        "source": { "ar": "الفوائد المجموعة (ص ٢٧٢)", "fr": "Al-Fawa'id al-Majmu'ah (p. 272)", "en": "Al-Fawa'id al-Majmu'ah (p. 272)" },
+        "quote": {
+          "ar": "في إسناده أبو عاتكة وهو ضعيف جدًا بل ذاهب الحديث، وحكم بوضعه جماعة.",
+          "fr": "Sa chaîne contient Abu 'Atikah, jugé extrêmement faible voire délaissé ; un groupe de savants l'a classé parmi les hadiths inventés.",
+          "en": "Its chain includes Abu 'Atikah, severely weak/abandoned; numerous scholars classified it as fabricated."
+        }
+      }
+    ],
+    "authenticAlternative": {
+      "ar": "«طلبُ العلمِ فريضةٌ على كلِّ مسلمٍ» (سنن ابن ماجه ٢٢٤ — صححه جمع من العلماء بشواهده) و«مَن سلَكَ طريقًا يلتمِسُ فيهِ علمًا سهَّلَ اللهُ لهُ طريقًا إلى الجنَّةِ» (صحيح مسلم ٢٦٩٩).",
+      "fr": "« La recherche du savoir est une obligation pour chaque musulman » (Sunan Ibn Majah 224, authentifié par ses voies convergentes) et « Celui qui emprunte un chemin à la recherche de la science, Allah lui facilite un chemin vers le Paradis » (Sahih Muslim 2699).",
+      "en": "'Seeking knowledge is an obligation upon every Muslim' (Sunan Ibn Majah 224) and 'Whoever treads a path seeking knowledge, Allah makes easy for him a path to Paradise' (Sahih Muslim 2699)."
+    }
+  },
+  {
+    "id": "homeland-faith",
+    "status": "fabricated",
+    "ar": "حب الوطن من الإيمان",
+    "fr": "L'amour de la patrie fait partie de la foi.",
+    "en": "Love of one's homeland is part of faith.",
+    "keywords": ["الوطن", "حب الوطن", "patrie", "homeland", "country", "faith", "foi"],
+    "verdict": {
+      "ar": "موضوع — ليس بحديث نبوي وإن صح معناه الفطري",
+      "fr": "Inventé — Ce n'est pas un hadith du Prophète ﷺ (même si le sens naturel est admissible)",
+      "en": "Fabricated — Not a Prophetic Hadith (though natural affection for home is human)"
+    },
+    "scholars": [
+      {
+        "name": { "ar": "الصغاني", "fr": "Al-Saghani", "en": "Al-Saghani" },
+        "source": { "ar": "الموضوعات (ص ٥٣)", "fr": "Al-Mawdu'at (p. 53)", "en": "Al-Mawdu'at (p. 53)" },
+        "quote": {
+          "ar": "موضوع، لا يُعرف له إسناد عن النبي ﷺ.",
+          "fr": "Classé explicitement parmi les hadiths inventés, sans chaîne remontant au Prophète ﷺ.",
+          "en": "Explicitly listed as fabricated with no chain tracing back to the Prophet ﷺ."
+        }
+      },
+      {
+        "name": { "ar": "السخاوي", "fr": "Al-Sakhawi", "en": "Al-Sakhawi" },
+        "source": { "ar": "المقاصد الحسنة (حديث ٣٨٦)", "fr": "Al-Maqasid al-Hasanah (#386)", "en": "Al-Maqasid al-Hasanah (#386)" },
+        "quote": {
+          "ar": "لم أقف عليه مرفوعًا، ومعناه صحيح في الجملة.",
+          "fr": "« Je ne lui ai trouvé aucune source attribuée au Prophète ﷺ, bien que le sens général soit convenable. »",
+          "en": "'I have not found any Prophetic attribution for it, though its general meaning is benign.'"
+        }
+      }
+    ],
+    "authenticAlternative": {
+      "ar": "ثبت حب النبي ﷺ لمكة والمدينة؛ كقوله ﷺ: «اللَّهُمَّ حَبِّبْ إِلَيْنَا الْمَدِينَةَ كَحُبِّنَا مَكَّةَ أَوْ أَشَدَّ» (صحيح البخاري ١٨٨٩).",
+      "fr": "L'affection naturelle du Prophète ﷺ pour La Mecque et Médine est authentiquement rapportée : « Ô Allah, fais-nous aimer Médine autant que nous aimons La Mecque, ou plus encore » (Sahih al-Bukhari 1889).",
+      "en": "The Prophet's ﷺ natural affection for Mecca and Medina is authentic: 'O Allah, make Medina beloved to us just as we love Mecca, or even more' (Sahih al-Bukhari 1889)."
+    }
+  },
+  {
+    "id": "differences-mercy",
+    "status": "baseless",
+    "ar": "اختلاف أمتي رحمة",
+    "fr": "La divergence de ma communauté est une miséricorde.",
+    "en": "Differences of opinion in my Ummah are a mercy.",
+    "keywords": ["اختلاف", "أمتي", "رحمة", "divergence", "differences", "mercy", "miséricorde"],
+    "verdict": {
+      "ar": "لا أصل له بإسناد صحيح ولا ضعيف ولا موضوع",
+      "fr": "Sans fondement — Aucune chaîne de transmission connue",
+      "en": "Baseless — No chain of transmission exists"
+    },
+    "scholars": [
+      {
+        "name": { "ar": "تقي الدين السبكي (نقله العجلوني)", "fr": "Al-Subki (cité par Al-Ajluni)", "en": "Al-Subki (cited by Al-Ajluni)" },
+        "source": { "ar": "كشف الخفاء (١/٦٤)", "fr": "Kashf al-Khafa (1/64)", "en": "Kashf al-Khafa (1/64)" },
+        "quote": {
+          "ar": "ليس بمعروف عند المحدثين ولم أقف له على سند صحيح ولا ضعيف ولا موضوع.",
+          "fr": "« Il n'est pas connu des spécialistes du hadith ; je n'ai trouvé pour lui aucune chaîne, ni authentique, ni faible, ni même forgée. »",
+          "en": "'It is unknown to Hadith scholars; I have not found a single chain for it—neither authentic, weak, nor fabricated.'"
+        }
+      },
+      {
+        "name": { "ar": "محمد ناصر الدين الألباني", "fr": "Al-Albani", "en": "Al-Albani" },
+        "source": { "ar": "السلسلة الضعيفة (حديث ٥٧)", "fr": "Silsilat al-Da'ifah (#57)", "en": "Silsilat al-Da'ifah (#57)" },
+        "quote": {
+          "ar": "لا أصل له.",
+          "fr": "Sans origine prophétique (La asl lahu).",
+          "en": "Has no Prophetic basis (La asl lahu)."
+        }
+      }
+    ],
+    "authenticAlternative": {
+      "ar": "الصواب أن يُنسب للعلماء في سعة الخلاف الفقهي المعتبر، أما النصوص الشرعية فتحث على الاجتماع والاعتصام بالكتاب والسنة.",
+      "fr": "Il convient de ne pas l'attribuer au Prophète ﷺ ; les textes authentiques encouragent l'union sur le Coran et la Sunna tout en respectant l'effort juridique (ijtihad) légitime.",
+      "en": "Do not attribute this to the Prophet ﷺ; authentic texts encourage unity upon the Quran and Sunnah while scholars discuss valid juristic ijtihad."
+    }
+  },
+  {
+    "id": "paradise-mothers-feet",
+    "status": "weak_wording_authentic_alt",
+    "ar": "الجنة تحت أقدام الأمهات",
+    "fr": "Le Paradis se trouve sous les pieds des mères.",
+    "en": "Paradise lies beneath the feet of mothers.",
+    "keywords": ["الجنة", "أقدام", "الأمهات", "paradis", "pieds", "mères", "paradise", "feet", "mothers"],
+    "verdict": {
+      "ar": "هذا اللفظ ضعيف / موضوع، ولكن له بديل صحيح في سنن النسائي!",
+      "fr": "Cette formulation exacte est faible, MAIS un hadith authentique de sens très proche existe chez An-Nasa'i !",
+      "en": "This exact wording is weak/unverified, BUT a very close authentic Hadith exists in Sunan an-Nasa'i!"
+    },
+    "scholars": [
+      {
+        "name": { "ar": "السخاوي والعجلوني", "fr": "Al-Sakhawi & Al-Ajluni", "en": "Al-Sakhawi & Al-Ajluni" },
+        "source": { "ar": "المقاصد الحسنة / كشف الخفاء", "fr": "Al-Maqasid al-Hasanah / Kashf al-Khafa", "en": "Al-Maqasid al-Hasanah / Kashf al-Khafa" },
+        "quote": {
+          "ar": "هذا اللفظ من طريق منصور بن المهاجر عن أبي النضر الأبار فيه ضعف شديد، ويغني عنه حديث معاوية بن جاهمة الصحيح.",
+          "fr": "La formulation populaire a une chaîne très faible, mais le hadith de Mu'awiyah ibn Jahimah chez An-Nasa'i la remplace avantageusement.",
+          "en": "The popular phrasing has a severely weak chain, while the authentic narration of Mu'awiyah ibn Jahimah suffices in its place."
+        }
+      }
+    ],
+    "authenticAlternative": {
+      "ar": "حديث معاوية بن جاهمة رضي الله عنه قال للنبي ﷺ: أردت الغزو، قال: «هَلْ لَكَ مِنْ أُمٍّ؟» قال: نعم. قال: «فَالْزَمْهَا، فَإِنَّ الْجَنَّةَ تَحْتَ رِجْلَيْهَا» (سنن النسائي ٣١٠٤ — حسن صحيح).",
+      "fr": "Mu'awiyah ibn Jahimah demanda au Prophète ﷺ de partir au combat. Il lui demanda : « As-tu encore ta mère ? » Il dit : Oui. Le Prophète ﷺ dit : « Reste à son service, car le Paradis est à ses pieds. » (Sunan an-Nasa'i 3104, authentifié).",
+      "en": "Mu'awiyah ibn Jahimah asked the Prophet ﷺ about going to battle. He asked: 'Do you have a mother?' He said yes. He ﷺ said: 'Stay with her, for Paradise is at her feet.' (Sunan an-Nasa'i 3104, authentic)."
+    }
+  },
+  {
+    "id": "work-for-dunya",
+    "status": "baseless",
+    "ar": "اعمل لدنياك كأنك تعيش أبدًا، واعمل لآخرتك كأنك تموت غدًا",
+    "fr": "Travaille pour ce bas-monde comme si tu allais vivre éternellement, et pour l'au-delà comme si tu allais mourir demain.",
+    "en": "Work for your worldly life as if you will live forever, and for your Hereafter as if you will die tomorrow.",
+    "keywords": ["لدنياك", "تعيش أبدا", "تموت غدا", "dunya", "éternellement", "forever", "demain", "tomorrow"],
+    "verdict": {
+      "ar": "لا يصح مرفوعًا إلى النبي ﷺ (يُروى موقوفًا عن عبد الله بن عمرو رضي الله عنهما)",
+      "fr": "Non authentique en tant que parole du Prophète ﷺ (attribué comme parole d'un Compagnon)",
+      "en": "Not authentic as a Prophetic Hadith (attributed to Companion 'Abdullah ibn 'Amr)"
+    },
+    "scholars": [
+      {
+        "name": { "ar": "الألباني", "fr": "Al-Albani", "en": "Al-Albani" },
+        "source": { "ar": "السلسلة الضعيفة (حديث ٨)", "fr": "Silsilat al-Da'ifah (#8)", "en": "Silsilat al-Da'ifah (#8)" },
+        "quote": {
+          "ar": "لا أصل له مرفوعًا إلى النبي ﷺ، وإنما أخرجه ابن قتيبة موقوفًا على عبد الله بن عمرو.",
+          "fr": "Ne remonte pas authentiquement au Prophète ﷺ ; rapporté en tant que parole de 'Abdullah ibn 'Amr (Mawquf).",
+          "en": "Has no authentic Prophetic chain; recorded by Ibn Qutaybah as a statement of 'Abdullah ibn 'Amr."
+        }
+      }
+    ],
+    "authenticAlternative": {
+      "ar": "«احْرِصْ عَلَى مَا يَنْفَعُكَ، وَاسْتَعِنْ بِاللَّهِ وَلَا تَعْجِزْ» (صحيح مسلم ٢٦٦٤) و«إِنْ قَامَتِ السَّاعَةُ وَفِي يَدِ أَحَدِكُمْ فَسِيلَةٌ... فَلْيَغْرِسْهَا» (مسند أحمد ١٢٩٠٢، صحيح).",
+      "fr": "« Veille à ce qui t'est profitable, cherche l'aide d'Allah et ne faiblis pas » (Sahih Muslim 2664) et « Si l'Heure survient alors que l'un de vous tient un jeune palmier... qu'il le plante » (Musnad Ahmad 12902, authentique).",
+      "en": "'Be eager for what benefits you, seek Allah's help, and do not give up' (Sahih Muslim 2664)."
+    }
+  },
+  {
+    "id": "cleanliness-faith",
+    "status": "weak_wording_authentic_alt",
+    "ar": "النظافة من الإيمان",
+    "fr": "La propreté fait partie de la foi.",
+    "en": "Cleanliness is part of faith.",
+    "keywords": ["النظافة", "الإيمان", "propreté", "cleanliness", "faith", "foi", "hygiène"],
+    "verdict": {
+      "ar": "هذا اللفظ ضعيف جدًا، واللفظ الصحيح في صحيح مسلم هو: «الطُّهُورُ شَطْرُ الإِيمَانِ»",
+      "fr": "Cette tournure exacte est très faible, mais le hadith authentique dans Sahih Muslim est : « La purification est la moitié de la foi » !",
+      "en": "This exact phrasing is very weak, whereas the authentic Hadith in Sahih Muslim is: 'Purification is half of faith!'"
+    },
+    "scholars": [
+      {
+        "name": { "ar": "العجلوني", "fr": "Al-Ajluni", "en": "Al-Ajluni" },
+        "source": { "ar": "كشف الخفاء (٢/٣١٢)", "fr": "Kashf al-Khafa (2/312)", "en": "Kashf al-Khafa (2/312)" },
+        "quote": {
+          "ar": "رواه الطبراني بإسناد ضعيف جدًا، ويغني عنه حديث مسلم الصحيح «الطهور شطر الإيمان».",
+          "fr": "Rapporté par At-Tabarani avec une chaîne très faible ; le hadith authentique de Muslim (« At-Tuhur shatr al-Iman ») le remplace parfaitement.",
+          "en": "Narrated by al-Tabarani with a very weak chain; replaced cleanly by Sahih Muslim's authentic narration."
+        }
+      }
+    ],
+    "authenticAlternative": {
+      "ar": "«الطُّهُورُ شَطْرُ الإِيمَانِ» (صحيح مسلم ٢٢٣).",
+      "fr": "« La purification est la moitié de la foi. » (Sahih Muslim 223).",
+      "en": "'Purification is half of faith.' (Sahih Muslim 223)."
+    }
+  },
+  {
+    "id": "knows-himself",
+    "status": "baseless",
+    "ar": "من عرف نفسه فقد عرف ربه",
+    "fr": "Celui qui se connaît lui-même connaît son Seigneur.",
+    "en": "Whoever knows himself knows his Lord.",
+    "keywords": ["عرف نفسه", "عرف ربه", "connaît", "lui-même", "seigneur", "knows himself", "lord"],
+    "verdict": {
+      "ar": "ليس بثابت عن النبي ﷺ (من كلام يحيى بن معاذ الرازي)",
+      "fr": "Non authentique en tant que hadith (parole célèbre du sage Yahya ibn Mu'adh ar-Razi)",
+      "en": "Not a Prophetic Hadith (attributed to the scholar Yahya ibn Mu'adh al-Razi)"
+    },
+    "scholars": [
+      {
+        "name": { "ar": "الإمام النووي وابن تيمية", "fr": "An-Nawawi & Ibn Taymiyyah", "en": "An-Nawawi & Ibn Taymiyyah" },
+        "source": { "ar": "المقاصد الحسنة للسخاوي / مجموع الفتاوى", "fr": "Al-Maqasid al-Hasanah / Majmu' al-Fatawa", "en": "Al-Maqasid al-Hasanah / Majmu' al-Fatawa" },
+        "quote": {
+          "ar": "قال النووي: ليس بثابت. وقال ابن تيمية: موضوع. وذكر السخاوي أنه من كلام يحيى بن معاذ.",
+          "fr": "An-Nawawi : « Non établi. » Ibn Taymiyyah : « Forgé (s'il est attribué au Prophète ﷺ). » Al-Sakhawi précise qu'il s'agit d'une parole de Yahya ibn Mu'adh.",
+          "en": "An-Nawawi: 'Not established.' Ibn Taymiyyah: 'Fabricated (if attributed to the Prophet ﷺ).' Al-Sakhawi notes it is a saying of Yahya ibn Mu'adh."
+        }
+      }
+    ],
+    "authenticAlternative": {
+      "ar": "تُروى هذه الجملة كحكمة من كلام السلف أو يحيى بن معاذ دون نسبتها إلى النبي ﷺ.",
+      "fr": "On peut citer cette phrase comme une parole de sagesse de Yahya ibn Mu'adh sans jamais l'attribuer au Prophète ﷺ.",
+      "en": "It may be quoted as a wise reflection of Yahya ibn Mu'adh without attributing it to the Prophet ﷺ."
+    }
+  },
+  {
+    "id": "ramadan-three-thirds",
+    "status": "weak",
+    "ar": "رمضان أوله رحمة، وأوسطه مغفرة، وآخره عتق من النار",
+    "fr": "Le début de Ramadan est miséricorde, son milieu est pardon, et sa fin est affranchissement du Feu.",
+    "en": "The first third of Ramadan is mercy, its middle is forgiveness, and its last is freedom from the Fire.",
+    "keywords": ["رمضان", "أوله رحمة", "أوسطه مغفرة", "عتق من النار", "ramadan", "miséricorde", "pardon", "mercy", "forgiveness"],
+    "verdict": {
+      "ar": "حديث ضعيف جدًا / منكر (ومعنى الرحمة والمغفرة والعتق ثابت في كل ليلة من رمضان!)",
+      "fr": "Hadith très faible (Munkar) — En réalité, la miséricorde, le pardon et l'affranchissement du Feu ont lieu CHAQUE nuit de Ramadan !",
+      "en": "Very weak / Munkar — In fact, authentic Hadiths show Allah frees people from the Fire EVERY night of Ramadan!"
+    },
+    "scholars": [
+      {
+        "name": { "ar": "ابن أبي حاتم والعقيلي والألباني", "fr": "Ibn Abi Hatim, Al-Uqayli & Al-Albani", "en": "Ibn Abi Hatim, Al-Uqayli & Al-Albani" },
+        "source": { "ar": "علل الحديث / السلسلة الضعيفة (٨٧١ و ١٥٦٩)", "fr": "Ilal al-Hadith / Silsilat al-Da'ifah (#871, #1569)", "en": "Ilal al-Hadith / Silsilat al-Da'ifah (#871, #1569)" },
+        "quote": {
+          "ar": "مداره على علي بن زيد بن جدعان وهو ضعيف، وحكم عليه ابن أبي حاتم بأنه منكر.",
+          "fr": "Sa chaîne repose sur 'Ali ibn Zayd ibn Jud'an (faible) ; Ibn Abi Hatim l'a jugé Munkar (rejeté).",
+          "en": "Its chain depends on 'Ali ibn Zayd ibn Jud'an (weak); Ibn Abi Hatim classified it as Munkar."
+        }
+      }
+    ],
+    "authenticAlternative": {
+      "ar": "«وَلِلَّهِ عُتَقَاءُ مِنَ النَّارِ، وَذَلِكَ كُلَّ لَيْلَةٍ» (جامع الترمذي ٦٨٢ — حسن صحيح).",
+      "fr": "« Et Allah a des affranchis du Feu, et cela chaque nuit [de Ramadan]. » (Jami at-Tirmidhi 682, authentique).",
+      "en": "'Allah has people whom He frees from the Fire, and that happens every single night [of Ramadan].' (Jami at-Tirmidhi 682, authentic)."
+    }
+  },
+  {
+    "id": "fast-healthy",
+    "status": "weak",
+    "ar": "صوموا تصحوا",
+    "fr": "Jeûnez et vous serez en bonne santé.",
+    "en": "Fast and you will become healthy.",
+    "keywords": ["صوموا", "تصحوا", "jeûnez", "santé", "fast", "healthy"],
+    "verdict": {
+      "ar": "حديث ضعيف الإسناد (وإن صح المعنى الطبي في الجملة)",
+      "fr": "Chaîne faible (Da'if) — Même si les bienfaits du jeûne sont reconnus médicalement",
+      "en": "Weak chain (Da'if) — Though the general health benefit is recognized"
+    },
+    "scholars": [
+      {
+        "name": { "ar": "العراقي والصغاني والألباني", "fr": "Al-Iraqi, Al-Saghani & Al-Albani", "en": "Al-Iraqi, Al-Saghani & Al-Albani" },
+        "source": { "ar": "تخريج الإحياء / السلسلة الضعيفة (٢٥٣)", "fr": "Takhrij al-Ihya / Silsilat al-Da'ifah (#253)", "en": "Takhrij al-Ihya / Silsilat al-Da'ifah (#253)" },
+        "quote": {
+          "ar": "رواه الطبراني في الأوسط بسند ضعيف فيه زهير بن محمد عن أهل الشام.",
+          "fr": "Rapporté par At-Tabarani dans Al-Awsat avec une chaîne faible ; il ne faut pas l'affirmer catégoriquement comme parole prophétique.",
+          "en": "Narrated by al-Tabarani with a weak chain; avoid attributing it decisively to the Prophet ﷺ."
+        }
+      }
+    ],
+    "authenticAlternative": {
+      "ar": "«الصِّيَامُ جُنَّةٌ» (صحيح البخاري ١٨٩٤ وصحيح مسلم ١١٥١).",
+      "fr": "« Le jeûne est un bouclier. » (Sahih al-Bukhari 1894 & Sahih Muslim 1151).",
+      "en": "'Fasting is a shield.' (Sahih al-Bukhari 1894 & Sahih Muslim 1151)."
+    }
+  },
+  {
+    "id": "ink-scholar-blood",
+    "status": "fabricated",
+    "ar": "مداد العلماء أثقل من دماء الشهداء",
+    "fr": "L'encre du savant est plus précieuse que le sang du martyr.",
+    "en": "The ink of the scholar is more precious than the blood of the martyr.",
+    "keywords": ["مداد", "العلماء", "الشهداء", "encre", "savant", "martyr", "ink", "scholar", "blood"],
+    "verdict": {
+      "ar": "ضعيف جدًا / موضوع (يُذكر من كلام الحسن البصري)",
+      "fr": "Très faible / Inventé en tant que hadith (attribué comme parole d'Al-Hasan al-Basri)",
+      "en": "Very weak / Fabricated as a Hadith (attributed as a statement of al-Hasan al-Basri)"
+    },
+    "scholars": [
+      {
+        "name": { "ar": "ابن الجوزي والسيوطي والسخاوي", "fr": "Ibn al-Jawzi, As-Suyuti & Al-Sakhawi", "en": "Ibn al-Jawzi, As-Suyuti & Al-Sakhawi" },
+        "source": { "ar": "العلل المتناهية / المقاصد الحسنة", "fr": "Al-Ilal al-Mutanahiyah / Al-Maqasid al-Hasanah", "en": "Al-Ilal al-Mutanahiyah / Al-Maqasid al-Hasanah" },
+        "quote": {
+          "ar": "قال ابن الجوزي: هذا حديث لا يصح، وقال السخاوي: سنده ضعيف جدًا، وصح موقوفًا عن الحسن البصري.",
+          "fr": "Ibn al-Jawzi : « Ce hadith n'est pas authentique. » Al-Sakhawi note que sa chaîne est très faible et qu'il s'agit plutôt d'une parole d'Al-Hasan al-Basri.",
+          "en": "Ibn al-Jawzi: 'Not authentic.' Al-Sakhawi notes its chain is very weak and traces it to al-Hasan al-Basri."
+        }
+      }
+    ],
+    "authenticAlternative": {
+      "ar": "«فَضْلُ الْعَالِمِ عَلَى الْعَابِدِ كَفَضْلِ الْقَمَرِ لَيْلَةَ الْبَدْرِ عَلَى سَائِرِ الْكَوَاكِبِ» (سنن أبي داود ٣٦٤١ — صحيح).",
+      "fr": "« La supériorité du savant sur le dévot est semblable à celle de la pleine lune sur l'ensemble des étoiles. » (Sunan Abi Dawud 3641, authentique).",
+      "en": "'The superiority of the scholar over the worshipper is like that of the full moon over all the other stars.' (Sunan Abi Dawud 3641, authentic)."
+    }
+  },
+  {
+    "id": "greater-jihad",
+    "status": "weak",
+    "ar": "رجعنا من الجهاد الأصغر إلى الجهاد الأكبر",
+    "fr": "Nous sommes revenus du petit jihad vers le grand jihad (contre l'âme).",
+    "en": "We have returned from the lesser jihad to the greater jihad.",
+    "keywords": ["الجهاد الأصغر", "الجهاد الأكبر", "petit jihad", "grand jihad", "lesser jihad", "greater jihad"],
+    "verdict": {
+      "ar": "لا يصح مرفوعًا إلى النبي ﷺ (هو من كلام إبراهيم بن أبي عبلة)",
+      "fr": "Non authentique en tant que hadith (parole du Tabi'i Ibrahim ibn Abi 'Ablah)",
+      "en": "Not authentic as a Prophetic Hadith (statement of the Tabi'i Ibrahim ibn Abi 'Ablah)"
+    },
+    "scholars": [
+      {
+        "name": { "ar": "الحافظ ابن حجر العسقلاني", "fr": "Ibn Hajar al-Asqalani", "en": "Ibn Hajar al-Asqalani" },
+        "source": { "ar": "تسديد القوس / كشف الخفاء (١/٤٢٤)", "fr": "Tasdid al-Qaws / Kashf al-Khafa (1/424)", "en": "Tasdid al-Qaws / Kashf al-Khafa (1/424)" },
+        "quote": {
+          "ar": "مشهور على الألسنة، وهو من كلام إبراهيم بن أبي عبلة في الكنى للنسائي، وليس بحديث مرفوع ثابت.",
+          "fr": "Célèbre sur les langues, mais Ibn Hajar précise qu'il s'agit en réalité d'une parole d'Ibrahim ibn Abi 'Ablah, non d'un hadith authentique.",
+          "en": "Famous on people's tongues, but Ibn Hajar notes it is actually a saying of Ibrahim ibn Abi 'Ablah rather than an authentic Hadith."
+        }
+      }
+    ],
+    "authenticAlternative": {
+      "ar": "«الْمُجَاهِدُ مَنْ جَاهَدَ نَفْسَهُ فِي طَاعَةِ اللَّهِ» (جامع الترمذي ١٦٢١ ومسند أحمد ٢٣٩٥٨ — صحيح).",
+      "fr": "« Le véritable combattant (Mujahid) est celui qui lutte contre sa propre âme dans l'obéissance à Allah. » (Jami at-Tirmidhi 1621, authentique).",
+      "en": "'The Mujahid is the one who strives against his own ego in obedience to Allah.' (Jami at-Tirmidhi 1621, authentic)."
+    }
+  },
+  {
+    "id": "divorce-throne",
+    "status": "fabricated",
+    "ar": "تزوجوا ولا تطلقوا فإن الطلاق يهتز له عرش الرحمن",
+    "fr": "Mariez-vous et ne divorcez pas, car le Trône du Tout-Miséricordieux tremble à cause du divorce.",
+    "en": "Marry and do not divorce, for the Throne of the Most Merciful shakes due to divorce.",
+    "keywords": ["الطلاق", "يهتز", "عرش", "divorce", "trône", "throne", "shakes"],
+    "verdict": {
+      "ar": "موضوع لا يصح عن النبي ﷺ",
+      "fr": "Inventé (Mawdu') — Ne remonte pas au Prophète ﷺ",
+      "en": "Fabricated (Mawdu') — Not from the Prophet ﷺ"
+    },
+    "scholars": [
+      {
+        "name": { "ar": "ابن الجوزي والشوكاني والصغاني", "fr": "Ibn al-Jawzi, Al-Shawkani & Al-Saghani", "en": "Ibn al-Jawzi, Al-Shawkani & Al-Saghani" },
+        "source": { "ar": "الموضوعات / الفوائد المجموعة (ص ١٣٩)", "fr": "Al-Mawdu'at / Al-Fawa'id al-Majmu'ah (p. 139)", "en": "Al-Mawdu'at / Al-Fawa'id al-Majmu'ah (p. 139)" },
+        "quote": {
+          "ar": "في إسناده عمرو بن جميع وهو كذاب وضاع، ولا يصح هذا الحديث بحال.",
+          "fr": "Contient 'Amr ibn Jami', reconnu menteur/fabricateur de hadiths ; ce récit est formellement jugé inventé.",
+          "en": "Its chain contains 'Amr ibn Jami', a known fabricator; the narration is fabricated."
+        }
+      }
+    ],
+    "authenticAlternative": {
+      "ar": "القرآن الكريم ينظم الطلاق بحكمة وعدل وإحسان عند تعذر العشرة (سورة البقرة ٢٢٩ وسورة الطلاق)، وثبت التحذير من سؤال الطلاق بغير بأس (سنن أبي داود ٢٢٢٦).",
+      "fr": "Le Coran encadre le divorce avec sagesse et équité lorsque la vie commune devient impossible (Sourate Al-Baqarah 229, Sourate At-Talaq), sans jamais évoquer de tremblement du Trône.",
+      "en": "The Quran legislates divorce with justice and dignity when reconciliation fails (Surah Al-Baqarah 2:229, Surah At-Talaq)."
+    }
+  },
+  {
+    "id": "rajab-shaban-ramadan",
+    "status": "weak",
+    "ar": "اللهم بارك لنا في رجب وشعبان وبلغنا رمضان",
+    "fr": "Ô Allah, bénis-nous en Rajab et Sha'ban, et fais-nous parvenir à Ramadan.",
+    "en": "O Allah, bless us in Rajab and Sha'ban, and allow us to reach Ramadan.",
+    "keywords": ["رجب", "شعبان", "بلغنا رمضان", "rajab", "shaban", "chabane", "ramadan"],
+    "verdict": {
+      "ar": "إسناده ضعيف (لكن الدعاء العام ببلوغ رمضان والبركة جائز دون نسبته للسنة الثابتة)",
+      "fr": "Chaîne faible (Da'if) — On peut faire cette invocation de manière générale, mais sans l'affirmer comme hadith authentique",
+      "en": "Weak chain (Da'if) — Making a general supplication to reach Ramadan is fine, without attributing the exact Hadith as Sahih"
+    },
+    "scholars": [
+      {
+        "name": { "ar": "الإمام النووي وابن رجب والألباني", "fr": "An-Nawawi, Ibn Rajab & Al-Albani", "en": "An-Nawawi, Ibn Rajab & Al-Albani" },
+        "source": { "ar": "الأذكار / لطائف المعارف / ضعيف الجامع (٤٣٩٥)", "fr": "Al-Adhkar / Lata'if al-Ma'arif / Da'if al-Jami' (#4395)", "en": "Al-Adhkar / Lata'if al-Ma'arif / Da'if al-Jami' (#4395)" },
+        "quote": {
+          "ar": "في إسناده زائدة بن أبي الرقاد (منكر الحديث عند البخاري) وزياد النميري (ضعيف).",
+          "fr": "Sa chaîne contient Za'idah ibn Abi ar-Ruqad (jugé Munkar par Al-Bukhari) et Ziyad an-Numayri (faible).",
+          "en": "Its chain includes Za'idah ibn Abi al-Ruqad (deemed Munkar by al-Bukhari) and Ziyad al-Numayri (weak)."
+        }
+      }
+    ],
+    "authenticAlternative": {
+      "ar": "كان السلف يدعون الله أن يبلغهم رمضان ويتقبل منهم، ويدعو المسلم بما شاء من الخير دون جزم بنسبة هذا اللفظ للنبي ﷺ.",
+      "fr": "Les pieux prédécesseurs invoquaient librement Allah pour atteindre Ramadan ; on peut donc faire ce du'a sans le présenter comme un hadith authentique.",
+      "en": "The early generations freely supplicated to reach Ramadan; one may supplicate similarly without claiming it is an authentic Prophetic Hadith."
+    }
+  },
+  {
+    "id": "sleeping-fasting-worship",
+    "status": "weak",
+    "ar": "نوم الصائم عبادة، وصمته تسبيح",
+    "fr": "Le sommeil du jeûneur est une adoration et son silence est une glorification.",
+    "en": "The sleep of a fasting person is worship and his silence is tasbih.",
+    "keywords": ["نوم الصائم", "عبادة", "تسبيح", "sommeil", "jeûneur", "sleep", "fasting", "worship"],
+    "verdict": {
+      "ar": "حديث ضعيف جدًا (بل ضعفه البيهقي والعراقي والمناوي والألباني)",
+      "fr": "Hadith très faible — Souvent partagé en Ramadan comme excuse pour dormir toute la journée",
+      "en": "Very weak Hadith — Widely shared during Ramadan despite weak transmission"
+    },
+    "scholars": [
+      {
+        "name": { "ar": "البيهقي والعراقي والألباني", "fr": "Al-Bayhaqi, Al-Iraqi & Al-Albani", "en": "Al-Bayhaqi, Al-Iraqi & Al-Albani" },
+        "source": { "ar": "شعب الإيمان / تخريج الإحياء / السلسلة الضعيفة (٤٦٩٦)", "fr": "Shu'ab al-Iman / Takhrij al-Ihya / Silsilat al-Da'ifah (#4696)", "en": "Shu'ab al-Iman / Takhrij al-Ihya / Silsilat al-Da'ifah (#4696)" },
+        "quote": {
+          "ar": "إسناده ضعيف جدًا فيه معروف بن حسان (ضعيف) وسليمان بن عمرو النخعي (أحد الكذابين).",
+          "fr": "Contient Sulayman ibn 'Amr an-Nakha'i, reconnu menteur/fabricateur par les imams du Jarh wa Ta'dil.",
+          "en": "Contains Sulayman ibn 'Amr al-Nakha'i, known as a fabricator among Hadith critics."
+        }
+      }
+    ],
+    "authenticAlternative": {
+      "ar": "«مَنْ صَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ» (صحيح البخاري ٣٨ وصحيح مسلم ٧٦٠).",
+      "fr": "« Quiconque jeûne Ramadan avec foi et espérance de récompense verra ses péchés passés pardonnés. » (Sahih al-Bukhari 38 & Sahih Muslim 760).",
+      "en": "'Whoever fasts Ramadan out of faith and seeking reward will have his previous sins forgiven.' (Sahih al-Bukhari 38 & Sahih Muslim 760)."
+    }
+  },
+  {
+    "id": "speak-in-mosque-eats-deeds",
+    "status": "baseless",
+    "ar": "الكلام في المسجد يأكل الحسنات كما تأكل النار الحطب",
+    "fr": "Parler dans la mosquée dévore les bonnes actions comme le feu dévore le bois.",
+    "en": "Talking in the mosque devours good deeds just as fire devours firewood.",
+    "keywords": ["المسجد", "الكلام", "يأكل الحسنات", "mosquée", "parler", "mosque", "talking", "firewood"],
+    "verdict": {
+      "ar": "لا أصل له عن النبي ﷺ",
+      "fr": "Sans fondement (inventé / aucune chaîne authentique)",
+      "en": "Baseless — Has no Prophetic foundation"
+    },
+    "scholars": [
+      {
+        "name": { "ar": "العراقي والسبكي والألباني", "fr": "Al-Iraqi, Al-Subki & Al-Albani", "en": "Al-Iraqi, Al-Subki & Al-Albani" },
+        "source": { "ar": "تخريج الإحياء / طبقات الشافعية / السلسلة الضعيفة (٤)", "fr": "Takhrij al-Ihya / Silsilat al-Da'ifah (#4)", "en": "Takhrij al-Ihya / Silsilat al-Da'ifah (#4)" },
+        "quote": {
+          "ar": "قال العراقي: لم أقف له على أصل. وقال السبكي: لم أجد له إسنادًا.",
+          "fr": "Al-Iraqi : « Je ne lui ai trouvé aucune source. » As-Subki : « Je ne lui ai trouvé aucune chaîne. »",
+          "en": "Al-Iraqi: 'I found no basis for it.' Al-Subki: 'I found no chain for it.'"
+        }
+      }
+    ],
+    "authenticAlternative": {
+      "ar": "ثبت في صحيح مسلم (٦٧٠) أن الصحابة كانوا يتحدثون في المسجد بأمر الجاهلية فيضحكون ويتبسم النبي ﷺ، مع مراعاة عدم التشويش على المصلين وترك البيع والشراء واللغو المحرم.",
+      "fr": "Il est rapporté dans Sahih Muslim (670) que les Compagnons échangeaient calmement dans la mosquée, tout en respectant la sacralité du lieu et sans déranger ceux qui prient ni faire de commerce.",
+      "en": "Sahih Muslim (670) shows Companions conversed respectfully in the mosque, while avoiding disturbing worshippers, commerce, or sinful speech."
+    }
+  },
+  {
+    "id": "world-without-muhammad",
+    "status": "fabricated",
+    "ar": "لولاك لما خلقت الأفلاك",
+    "fr": "Sans toi (ô Muhammad), Je n'aurais pas créé les univers / les cieux.",
+    "en": "Were it not for you, I would not have created the universe.",
+    "keywords": ["لولاك", "الأفلاك", "خلقت", "univers", "cieux", "universe", "created"],
+    "verdict": {
+      "ar": "موضوع — لا يصح عن النبي ﷺ",
+      "fr": "Inventé (Mawdu') selon les maîtres du Hadith",
+      "en": "Fabricated (Mawdu') according to Hadith masters"
+    },
+    "scholars": [
+      {
+        "name": { "ar": "الصغاني والعجلوني والألباني", "fr": "Al-Saghani, Al-Ajluni & Al-Albani", "en": "Al-Saghani, Al-Ajluni & Al-Albani" },
+        "source": { "ar": "الموضوعات للصغاني (ص ٥٢) / كشف الخفاء (٢/١٦٤)", "fr": "Al-Mawdu'at d'Al-Saghani (p. 52) / Kashf al-Khafa (2/164)", "en": "Al-Saghani's Al-Mawdu'at (p. 52) / Kashf al-Khafa (2/164)" },
+        "quote": {
+          "ar": "قال الصغاني: موضوع. وأقره جماعة من المحققين كابن تيمية والشوكاني والألباني.",
+          "fr": "Al-Saghani l'a classé parmi les hadiths inventés, confirmé par Ibn Taymiyyah, Al-Shawkani et Al-Albani.",
+          "en": "Al-Saghani classified it as fabricated, affirmed by Ibn Taymiyyah, al-Shawkani, and al-Albani."
+        }
+      }
+    ],
+    "authenticAlternative": {
+      "ar": "قال تعالى: ﴿وَمَا خَلَقْتُ الْجِنَّ وَالْإِنْسَ إِلَّا لِيَعْبُدُونِ﴾ (الذاريات: ٥٦)، ومكانة النبي ﷺ عظيمة ثابتة في القرآن والصحيحين كقوله ﷺ: «أَنَا سَيِّدُ وَلَدِ آدَمَ يَوْمَ الْقِيَامَةِ» (صحيح مسلم ٢٢٧٨).",
+      "fr": "Allah dit : « Je n'ai créé les djinns et les hommes que pour qu'ils M'adorent » (Coran 51:56), et le rang immense du Prophète ﷺ est établi par des textes authentiques comme Sahih Muslim 2278.",
+      "en": "Allah says: 'I did not create jinn and mankind except to worship Me' (Quran 51:56), and the Prophet's ﷺ lofty status is authentically established in Sahih Muslim 2278."
+    }
+  },
+  {
+    "id": "ask-charity-poor-or-wealth",
+    "status": "fabricated",
+    "ar": "من صلى الفجر ثم جلس... / من نشر هذا الدعاء سمع خبرًا سارًا",
+    "fr": "« Quiconque partage ce message / cette invocation à 10 personnes recevra une bonne nouvelle... »",
+    "en": "'Whoever forwards this message/dua to 10 people will receive good news...'",
+    "keywords": ["نشر", "أرسلها", "عشرة", "خبر سار", "partage", "whatsapp", "10 personnes", "forward", "chain message"],
+    "verdict": {
+      "ar": "كذب وافتراء منتشر على واتساب — لا أصل له في الإسلام!",
+      "fr": "Chaîne WhatsApp mensongère — Aucun fondement en Islam !",
+      "en": "Viral WhatsApp hoax — Completely baseless in Islam!"
+    },
+    "scholars": [
+      {
+        "name": { "ar": "إجماع أهل العلم على تحريم الكذب على النبي ﷺ", "fr": "Consensus des savants", "en": "Consensus of Islamic Scholars" },
+        "source": { "ar": "صحيح البخاري (١٠٧) وصحيح مسلم (المقدمة)", "fr": "Sahih al-Bukhari (#107) & Sahih Muslim (Intro)", "en": "Sahih al-Bukhari (#107) & Sahih Muslim (Intro)" },
+        "quote": {
+          "ar": "«مَنْ كَذَبَ عَلَيَّ مُتَعَمِّدًا فَلْيَتَبَوَّأْ مَقْعَدَهُ مِنَ النَّارِ» — وفي مقدمة مسلم: «كَفَى بِالْمَرْءِ كَذِبًا أَنْ يُحَدِّثَ بِكُلِّ مَا سَمِعَ».",
+          "fr": "Le Prophète ﷺ a mis en garde : « Il suffit à une personne comme mensonge de répéter tout ce qu'elle entend » (Sahih Muslim, Intro).",
+          "en": "The Prophet ﷺ warned: 'It is enough falsehood for a person to narrate everything they hear' (Sahih Muslim, Intro)."
+        }
+      }
+    ],
+    "authenticAlternative": {
+      "ar": "انشر الخير والدعاء الصحيح الثابت عن النبي ﷺ دون وعود كاذبة أو تهديد بعدد الإرسالات.",
+      "fr": "Partage des rappels et invocations authentiques librement, sans jamais promettre de miracle lié à un nombre de transferts.",
+      "en": "Share authentic reminders freely without superstitious promises or threats tied to forwarding counts."
+    }
+  },
+  {
+    "id": "be-merciful-earth",
+    "status": "authentic_verified_ref",
+    "ar": "الراحمون يرحمهم الرحمن، ارحموا من في الأرض يرحمكم من في السماء",
+    "fr": "Les miséricordieux, le Tout-Miséricordieux leur fait miséricorde. Faites miséricorde à ceux qui sont sur terre, Celui qui est au-dessus des cieux vous fera miséricorde.",
+    "en": "The merciful will be shown mercy by the Most Merciful. Be merciful to those on earth and the One above the heavens will have mercy upon you.",
+    "keywords": ["الراحمون", "يرحمهم", "ارحموا", "miséricorde", "merciful", "earth", "terre"],
+    "verdict": {
+      "ar": "حديث صحيح مشهور (يُعرف بحديث الرحمة المسلسل بالأولية)",
+      "fr": "Hadith authentique célèbre (Sunan Abi Dawud 4941 & Jami at-Tirmidhi 1924)",
+      "en": "Famous Authentic Hadith (Sunan Abi Dawud 4941 & Jami at-Tirmidhi 1924)"
+    },
+    "scholars": [
+      {
+        "name": { "ar": "الإمام الترمذي والألباني", "fr": "Imam at-Tirmidhi & Al-Albani", "en": "Imam at-Tirmidhi & Al-Albani" },
+        "source": { "ar": "جامع الترمذي (١٩٢٤) وسنن أبي داود (٤٩٤١)", "fr": "Jami at-Tirmidhi (#1924) & Sunan Abi Dawud (#4941)", "en": "Jami at-Tirmidhi (#1924) & Sunan Abi Dawud (#4941)" },
+        "quote": {
+          "ar": "قال الترمذي: هذا حديث حسن صحيح، واعتاد المحدثون أن يبدؤوا به مجالس السماع.",
+          "fr": "At-Tirmidhi l'a qualifié de Hasan Sahih ; les maîtres du Hadith ont pour tradition d'ouvrir leurs cours par ce hadith.",
+          "en": "Al-Tirmidhi graded it Hasan Sahih; Hadith masters traditionally open their teaching sessions with it."
+        }
+      }
+    ],
+    "authenticAlternative": {
+      "ar": "رواه أبو داود (٤٩٤١) والترمذي (١٩٢٤) عن عبد الله بن عمرو رضي الله عنهما.",
+      "fr": "Rapporté par Abu Dawud (4941) et At-Tirmidhi (1924) d'après 'Abdullah ibn 'Amr.",
+      "en": "Narrated by Abu Dawud (4941) and al-Tirmidhi (1924) from 'Abdullah ibn 'Amr."
+    }
+  },
+  {
+    "id": "black-seed",
+    "status": "authentic_verified_ref",
+    "ar": "إن هذه الحبة السوداء شفاء من كل داء إلا السام",
+    "fr": "Certes, cette graine noire est un remède contre toute maladie sauf la mort.",
+    "en": "This black seed is a healing for every disease except death.",
+    "keywords": ["الحبة السوداء", "شفاء", "graine noire", "nigelle", "black seed", "healing"],
+    "verdict": {
+      "ar": "حديث صحيح متفق عليه (في الصحيحين)",
+      "fr": "Hadith authentique unanimement reconnu (Sahih al-Bukhari 5687 & Sahih Muslim 2215)",
+      "en": "Agreed-upon Authentic Hadith (Sahih al-Bukhari 5687 & Sahih Muslim 2215)"
+    },
+    "scholars": [
+      {
+        "name": { "ar": "البخاري ومسلم وابن حجر", "fr": "Al-Bukhari, Muslim & Ibn Hajar", "en": "Al-Bukhari, Muslim & Ibn Hajar" },
+        "source": { "ar": "صحيح البخاري (٥٦٨٧) وفتح الباري (١٠/١٤٤)", "fr": "Sahih al-Bukhari (#5687) & Fath al-Bari (10/144)", "en": "Sahih al-Bukhari (#5687) & Fath al-Bari (10/144)" },
+        "quote": {
+          "ar": "أخرجه البخاري ومسلم، وشرح العلماء أن المراد بالعموم ما تقبله الطبيعة والعلاج دون ترك التداوي المشروع.",
+          "fr": "Rapporté par Al-Bukhari et Muslim ; les savants expliquent qu'elle fait partie des causes bénéfiques sans exclure la médecine et les autres soins légitimes.",
+          "en": "Narrated by al-Bukhari and Muslim; scholars explain it indicates broad medicinal benefit alongside proper medical treatment."
+        }
+      }
+    ],
+    "authenticAlternative": {
+      "ar": "صحيح البخاري (٥٦٨٧، ٥٦٨٨) وصحيح مسلم (٢٢١٥).",
+      "fr": "Sahih al-Bukhari (5687, 5688) et Sahih Muslim (2215).",
+      "en": "Sahih al-Bukhari (5687, 5688) and Sahih Muslim (2215)."
+    }
+  }
+]

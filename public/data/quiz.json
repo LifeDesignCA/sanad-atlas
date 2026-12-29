@@ -1,0 +1,162 @@
+[
+  {
+    "id": "q1",
+    "category": "verify",
+    "question": {
+      "ar": "ما حكم القول المشهور: «اطلبوا العلم ولو بالصين» كحديث مرفوع عن النبي ﷺ؟",
+      "fr": "Quel est le statut de la phrase célèbre « Cherchez la science jusqu'en Chine » en tant que hadith prophétique ?",
+      "en": "What is the grading of the famous saying 'Seek knowledge even in China' as a Prophetic Hadith?"
+    },
+    "options": [
+      { "ar": "صحيح متفق عليه في البخاري ومسلم", "fr": "Sahih (dans Al-Bukhari et Muslim)", "en": "Sahih (in al-Bukhari & Muslim)" },
+      { "ar": "باطل / موضوع لا يصح عن النبي ﷺ", "fr": "Inventé / Infondé (ne remonte pas authentiquement au Prophète ﷺ)", "en": "Fabricated / Baseless as a Prophetic Hadith" },
+      { "ar": "حديث متواتر لفظًا", "fr": "Mutawatir verbal", "en": "Verbatim Mutawatir" }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ar": "حكم عليه ابن حبان وابن الجوزي والشوكاني والألباني بالبطلان والوضع لوجود أبي عاتكة في سنده. ويغني عنه حديث مسلم الصحيح: «من سلك طريقًا يلتمس فيه علمًا سهل الله له طريقًا إلى الجنة».",
+      "fr": "Ibn Hibban, Ibn al-Jawzi et Al-Shawkani l'ont classé infondé/inventé. On le remplace par le hadith authentique de Sahih Muslim (2699) sur le chemin de la science.",
+      "en": "Ibn Hibban, Ibn al-Jawzi, and al-Shawkani classified it as baseless/fabricated; Sahih Muslim 2699 provides an authentic alternative on seeking knowledge."
+    }
+  },
+  {
+    "id": "q2",
+    "category": "mustalah",
+    "question": {
+      "ar": "حديث «إنما الأعمال بالنيات» (أول حديث في صحيح البخاري) رواه عمر ثم علقمة ثم محمد التيمي ثم يحيى بن سعيد وحده. ما نوعه من حيث عدد الطرق في بدايته؟",
+      "fr": "Le hadith « Les actes ne valent que par les intentions » (Bukhari #1) n'a qu'un seul rapporteur par génération sur ses 3 premiers maillons. Comment le classe-t-on ?",
+      "en": "The Hadith 'Actions are by intentions' (Bukhari #1) has only one narrator per generation in its first links. How is it classified by chain count?"
+    },
+    "options": [
+      { "ar": "غريب وصحيح في أعلى درجات الصحة", "fr": "Gharib (unique) ET parfaitement Sahih (authentique)", "en": "Gharib (single-chained) AND highest-grade Sahih" },
+      { "ar": "ضعيف لأن الغريب دائمًا ضعيف", "fr": "Faible, car un hadith Gharib est toujours faible", "en": "Weak, because Gharib always means weak" },
+      { "ar": "متواتر لفظًا عن أكثر من ٦٠ صحابيًا", "fr": "Mutawatir par plus de 60 Compagnons", "en": "Mutawatir through 60+ Companions" }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ar": "خطأ شائع أن يُظن أن «الغريب» يعني الضعيف! الغرابة تصف عدد الرواة في الطبقة فقط، وحديث «إنما الأعمال بالنيات» غريب صحيح متفق عليه، ثم استفاض وتفرع عن يحيى بن سعيد.",
+      "fr": "Idée reçue très fréquente : « Gharib » décrit uniquement le nombre de chaînes (1 seul maillon), jamais la faiblesse ! Bukhari #1 est à la fois Gharib au début et unanimement authentique.",
+      "en": "A common misconception is that Gharib means weak! It only refers to having a single narrator at a link; Bukhari #1 is both Gharib early on and unanimously Sahih."
+    }
+  },
+  {
+    "id": "q3",
+    "category": "chronology",
+    "question": {
+      "ar": "فحص التواريخ: لو وجدت سندًا يروي فيه راوٍ تُوفي سنة ٢٩٠ هـ مباشرة عن صحابي تُوفي سنة ٥٨ هـ، ماذا تستنتج فورًا؟",
+      "fr": "Test chronologique : si une chaîne fait rapporter directement un savant mort en 290 H d'un Compagnon mort en 58 H, que conclut le critique du Hadith ?",
+      "en": "Chronology check: If a chain shows a narrator who died in 290 AH narrating directly from a Companion who died in 58 AH, what do you conclude?"
+    },
+    "options": [
+      { "ar": "السند متصل وسليم تمامًا", "fr": "La chaîne est continue et valide", "en": "The chain is unbroken and valid" },
+      { "ar": "يوجد انقطاع واضح في السند (معضل / منقطع) لاستحالة المعاصرة", "fr": "Rupture évidente (Mu'dal / Munqati') : rencontre chronologiquement impossible", "en": "Obvious broken chain (Mu'dal/Munqati'): meeting was chronologically impossible" },
+      { "ar": "الحديث متواتر", "fr": "Le hadith est Mutawatir", "en": "The Hadith is Mutawatir" }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ar": "الفارق الزمني ٢٣٢ سنة يستحيل معه اللقاء! لذلك كان علم التواريخ والوفيات والطبقات سلاح المحدثين الأساسي لكشف الأسانيد المنقطعة والمختلقة.",
+      "fr": "Un écart de 232 ans rend toute rencontre impossible ! C'est exactement pourquoi les savants du Hadith ont compilé les dates de décès et les 12 Tabaqat.",
+      "en": "A 232-year gap makes meeting impossible—precisely why Hadith scholars compiled death dates and the 12 Tabaqat."
+    }
+  },
+  {
+    "id": "q4",
+    "category": "verify",
+    "question": {
+      "ar": "ما الوضع الدقيق للفظ المشهور: «الجنة تحت أقدام الأمهات»؟",
+      "fr": "Quelle est la réalité scientifique sur la phrase « Le Paradis est sous les pieds des mères » ?",
+      "en": "What is the scholarly status of 'Paradise lies under the feet of mothers'?"
+    },
+    "options": [
+      { "ar": "اللفظ المشهور ضعيف السند، لكن له حديث بديل صحيح في سنن النسائي: «فالزمها فإن الجنة تحت رجليها»", "fr": "La formule exacte est faible, mais il existe un hadith authentique très proche dans Sunan an-Nasa'i (3104)", "en": "The exact phrasing is weak, but an authentic close alternative exists in Sunan an-Nasa'i (3104)" },
+      { "ar": "لا يوجد أي حديث صحيح في بر الأم والجنة", "fr": "Il n'existe aucun hadith authentique reliant la mère au Paradis", "en": "No authentic Hadith links serving one's mother to Paradise" },
+      { "ar": "رواه البخاري بهذا اللفظ الحرفي", "fr": "Rapporté mot pour mot par Al-Bukhari", "en": "Narrated verbatim by al-Bukhari" }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ar": "في سنن النسائي (٣١٠٤) بسند صحيح أن النبي ﷺ قال لمعاوية بن جاهمة: «فالزمها فإن الجنة تحت رجليها»، وهو يغني تمامًا عن اللفظ الضعيف.",
+      "fr": "Dans Sunan an-Nasa'i (3104), le Prophète ﷺ a dit authentiquement à Mu'awiyah ibn Jahimah : « Reste à son service, car le Paradis est à ses pieds. »",
+      "en": "In Sunan an-Nasa'i (3104), the Prophet ﷺ authentically said to Mu'awiyah ibn Jahimah: 'Stay with her, for Paradise is at her feet.'"
+    }
+  },
+  {
+    "id": "q5",
+    "category": "rijal",
+    "question": {
+      "ar": "ما الاسم الحقيقي لأكثر الصحابة رواية للحديث «أبو هريرة» رضي الله عنه؟",
+      "fr": "Quel est le vrai nom du Compagnon le plus prolifique en transmission de hadiths, « Abu Hurayrah » ?",
+      "en": "What is the real name of the most prolific Companion narrator, 'Abu Hurayrah'?"
+    },
+    "options": [
+      { "ar": "عبد الله بن مسعود", "fr": "Abdullah ibn Mas'ud", "en": "'Abdullah ibn Mas'ud" },
+      { "ar": "عبد الرحمن بن صخر الدوسي", "fr": "Abd al-Rahman ibn Sakhr ad-Dawsi", "en": "'Abd al-Rahman ibn Sakhr al-Dawsi" },
+      { "ar": "أنس بن مالك النجاري", "fr": "Anas ibn Malik al-Najjari", "en": "Anas ibn Malik al-Najjari" }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ar": "أشهر أقوال المحققين أن اسمه في الإسلام عبد الرحمن بن صخر الدوسي رضي الله عنه (توفي نحو ٥٧–٥٩ هـ)، وروى عنه مئات التابعين.",
+      "fr": "Selon l'avis le plus retenu des historiens, son nom en Islam est Abd al-Rahman ibn Sakhr ad-Dawsi (mort vers 57–59 H), avec des centaines d'élèves.",
+      "en": "The strongest view is that his name in Islam was 'Abd al-Rahman ibn Sakhr al-Dawsi (d. ~57–59 AH), with hundreds of students."
+    }
+  },
+  {
+    "id": "q6",
+    "category": "verify",
+    "question": {
+      "ar": "ما حكم عبارة «اختلاف أمتي رحمة»؟",
+      "fr": "Quel est le verdict des savants du Hadith sur « La divergence de ma communauté est une miséricorde » ?",
+      "en": "What is the Hadith scholars' verdict on 'Differences in my Ummah are a mercy'?"
+    },
+    "options": [
+      { "ar": "حديث صحيح في صحيح مسلم", "fr": "Hadith authentique dans Sahih Muslim", "en": "Authentic Hadith in Sahih Muslim" },
+      { "ar": "لا أصل له — لم يقف المحدثون له على إسناد صحيح ولا ضعيف ولا موضوع", "fr": "Sans fondement — aucune chaîne connue (ni authentique, ni faible, ni forgée)", "en": "Baseless — no known chain of transmission whatsoever" },
+      { "ar": "حديث قدسي", "fr": "Hadith Qudsi", "en": "Hadith Qudsi" }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ar": "قال الإمام السبكي (كما في كشف الخفاء للعجلوني): «ليس بمعروف عند المحدثين ولم أقف له على سند صحيح ولا ضعيف ولا موضوع».",
+      "fr": "L'Imam as-Subki (cité dans Kashf al-Khafa) a déclaré qu'il n'a aucune chaîne connue chez les spécialistes du Hadith.",
+      "en": "Imam al-Subki (in Kashf al-Khafa) stated it has no known chain of any kind among Hadith scholars."
+    }
+  },
+  {
+    "id": "q7",
+    "category": "mustalah",
+    "question": {
+      "ar": "ماذا يُسمى الحديث الذي يرفعه التابعي مباشرة إلى النبي ﷺ دون ذكر الصحابي؟",
+      "fr": "Comment appelle-t-on un hadith où un Suivant (Tabi'i) cite directement le Prophète ﷺ sans mentionner le Compagnon ?",
+      "en": "What is a Hadith called when a Tabi'i quotes the Prophet ﷺ directly without naming the Companion?"
+    },
+    "options": [
+      { "ar": "حديث مرسل", "fr": "Mursal", "en": "Mursal" },
+      { "ar": "حديث متواتر", "fr": "Mutawatir", "en": "Mutawatir" },
+      { "ar": "حديث موضوع", "fr": "Mawdu' (Inventé)", "en": "Mawdu' (Fabricated)" }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ar": "المرسل هو ما سقط من آخر إسناده من بعد التابعي؛ وهو من أقسام الانقطاع عند جمهور المحدثين، بخلاف الموضوع الذي هو الكذب المختلق.",
+      "fr": "C'est le Mursal : il y a une rupture au niveau du Compagnon (à ne pas confondre avec le Mawdu', qui est un mensonge inventé).",
+      "en": "It is called Mursal—a specific form of chain discontinuity at the Companion level, distinct from fabrication (Mawdu')."
+    }
+  },
+  {
+    "id": "q8",
+    "category": "rijal",
+    "question": {
+      "ar": "في «تقريب التهذيب» لابن حجر، أي من هذه الرتب أعلى في التوثيق؟",
+      "fr": "Dans l'échelle de fiabilité (Jarh wa Ta'dil) d'Ibn Hajar, quel rang est le plus élevé ?",
+      "en": "In Ibn Hajar's Taqrib reliability scale, which rank is highest?"
+    },
+    "options": [
+      { "ar": "صدوق (Saduq)", "fr": "Saduq (Véridique)", "en": "Saduq (Truthful)" },
+      { "ar": "ثقة ثبت (Thiqa Thabt)", "fr": "Thiqa Thabt (Fiable et d'une fermeté exemplaire)", "en": "Thiqa Thabt (Trustworthy & Steadfast)" },
+      { "ar": "مقبول (Maqbul)", "fr": "Maqbul (Acceptable)", "en": "Maqbul (Acceptable)" }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ar": "بعد الصحابة تأتي مراتب التأكيد في التوثيق مثل «ثقة ثبت» و«ثقة حافظ»، ثم «ثقة»، ثم «صدوق»، ثم «مقبول».",
+      "fr": "Après les Compagnons, le degré « Thiqa Thabt » surpasse « Thiqa », qui surpasse « Saduq », qui surpasse « Maqbul ».",
+      "en": "After the Companions, reinforced trustworthiness ('Thiqa Thabt') ranks above 'Thiqa', then 'Saduq', then 'Maqbul'."
+    }
+  }
+]

@@ -1,0 +1,362 @@
+[
+  {
+    "id": "sanad",
+    "category": "foundations",
+    "ar": "السند (الإسناد)",
+    "fr": "Sanad / Isnad (Chaîne de transmission)",
+    "en": "Sanad / Isnad (Chain of Transmission)",
+    "simple": {
+      "ar": "سلسلة أسماء الرواة الذين نقلوا الحديث واحدًا عن واحد حتى يصل إلى النبي ﷺ.",
+      "fr": "La liste ordonnée des personnes ayant transmis un hadith de génération en génération jusqu'au Prophète ﷺ.",
+      "en": "The ordered chain of narrators who transmitted a Hadith from one generation to the next back to the Prophet ﷺ."
+    },
+    "advanced": {
+      "ar": "حكاية طريق المتن؛ أي سلسلة الرجال الموصلة إلى المتن. قال عبد الله بن المبارك: «الإسناد من الدين، ولولا الإسناد لقال من شاء ما شاء» (مقدمة صحيح مسلم).",
+      "fr": "Récit détaillé du chemin menant au texte (Matn). Abdullah ibn al-Mubarak a dit : « L'Isnad fait partie de la religion ; sans l'Isnad, quiconque dirait ce qu'il veut » (Intro de Sahih Muslim).",
+      "en": "The exact pathway leading to the Matn. 'Abdullah ibn al-Mubarak said: 'The Isnad is part of the religion; were it not for the Isnad, anyone would say whatever they wished' (Sahih Muslim Intro)."
+    },
+    "source": "نزهة النظر لابن حجر / مقدمة صحيح مسلم"
+  },
+  {
+    "id": "matn",
+    "category": "foundations",
+    "ar": "المتن",
+    "fr": "Matn (Texte du Hadith)",
+    "en": "Matn (Main Text)",
+    "simple": {
+      "ar": "نص الكلام نفسه الذي يُنسب إلى النبي ﷺ بعد انتهاء سلسلة الرواة.",
+      "fr": "Le contenu proprement dit (parole, acte ou approbation) qui vient après la chaîne des rapporteurs.",
+      "en": "The actual wording (saying, action, or approval) that follows the chain of narrators."
+    },
+    "advanced": {
+      "ar": "ما ينتهي إليه السند من الكلام، ويُدرس إلى جانب السند للتحقق من عدم وجود شذوذ أو علة قادحة أو نكارة في المعنى.",
+      "fr": "Ce à quoi aboutit l'Isnad. Les savants l'examinent parallèlement à la chaîne pour détecter toute anomalie (Shudhudh) ou défaut caché ('Illah).",
+      "en": "The speech at which the chain terminates, analyzed alongside the chain to detect anomalies (Shudhudh) or hidden defects ('Illah)."
+    },
+    "source": "نزهة النظر لابن حجر"
+  },
+  {
+    "id": "sahih",
+    "category": "grades",
+    "ar": "الحديث الصحيح",
+    "fr": "Sahih (Authentique)",
+    "en": "Sahih (Authentic)",
+    "simple": {
+      "ar": "أعلى درجات القبول: سنده متصل، وكل رواته صادقون متقنون للحفظ، وليس فيه عيب خفي ولا مخالفة لمن هو أوثق.",
+      "fr": "Le plus haut degré d'authenticité : chaîne ininterrompue, rapporteurs tous intègres et doués d'une mémoire précise, sans contradiction ni défaut caché.",
+      "en": "Highest grade of authenticity: unbroken chain of upright, precise narrators, free of contradictions or hidden defects."
+    },
+    "advanced": {
+      "ar": "ما اتصل سنده بنقل العدل التام الضبط عن مثله إلى منتهاه من غير شذوذ ولا علة. وهي الشروط الخمسة التي قررها ابن الصلاح وابن حجر.",
+      "fr": "Réunit les 5 conditions canoniques codifiées par Ibn al-Salah et Ibn Hajar : 1) Continuité (Ittisal), 2) Intégrité ('Adalah), 3) Précision mémorielle (Dabt), 4) Absence d'anomalie (Shudhudh), 5) Absence de défaut caché ('Illah).",
+      "en": "Meets all five classical conditions: unbroken chain (Ittisal), moral integrity ('Adalah), precise retention (Dabt), freedom from anomaly (Shudhudh), and freedom from hidden defects ('Illah)."
+    },
+    "source": "مقدمة ابن الصلاح (ص ١١) / نزهة النظر"
+  },
+  {
+    "id": "hasan",
+    "category": "grades",
+    "ar": "الحديث الحسن",
+    "fr": "Hasan (Bon / Fiable)",
+    "en": "Hasan (Good / Sound)",
+    "simple": {
+      "ar": "حديث مقبول يُحتج به مثل الصحيح، إلا أن أحد رواته أخف حفظًا قليلًا من درجة الحفظ التام.",
+      "fr": "Hadith accepté qui fait autorité comme le Sahih, mais dont un rapporteur a une précision mémorielle légèrement inférieure à l'excellence absolue.",
+      "en": "An accepted Hadith meeting Sahih conditions except that one or more narrators have slightly lighter precision (khiffat al-dabt)."
+    },
+    "advanced": {
+      "ar": "ما اتصل سنده بنقل عدل خف ضبطه من غير شذوذ ولا علة (الحسن لذاته)، وقد يرتقي إلى الصحيح لغيره إذا تعددت طرقه.",
+      "fr": "Distingué entre Hasan li-dhatihi (bon par lui-même) et Hasan li-ghayrihi (renforcé par d'autres chaînes). Plusieurs chaînes Hasan peuvent l'élever au rang de Sahih li-ghayrihi.",
+      "en": "Divided into Hasan li-dhatihi and Hasan li-ghayrihi; multiple independent Hasan chains can elevate a report to Sahih li-ghayrihi."
+    },
+    "source": "نزهة النظر لابن حجر"
+  },
+  {
+    "id": "daif",
+    "category": "grades",
+    "ar": "الحديث الضعيف",
+    "fr": "Da'if (Faible)",
+    "en": "Da'if (Weak)",
+    "simple": {
+      "ar": "حديث فقد شرطًا أو أكثر من شروط القبول (مثل انقطاع في السند أو ضعف في حفظ أحد الرواة).",
+      "fr": "Hadith qui ne remplit pas une ou plusieurs des 5 conditions d'authenticité (ex. chaîne rompue ou rapporteur à mémoire défaillante).",
+      "en": "A narration missing one or more conditions of acceptance (e.g., a broken chain or a narrator with poor memory)."
+    },
+    "advanced": {
+      "ar": "ما لم يجمع صفة الصحيح ولا الحسن لفقد شرط من شروطه. وهو مراتب: منه الضعيف اليسير الذي ينجبر بالمتابعات، ومنه الضعيف جدًا الذي لا ينجبر.",
+      "fr": "Possède plusieurs degrés : une faiblesse légère (ex. mémoire moyenne) peut parfois être corroborée, tandis qu'une faiblesse sévère (accusé de mensonge) ne peut jamais être rattrapée.",
+      "en": "Ranges in severity: minor weakness may be strengthened by corroborating chains, whereas severe weakness cannot."
+    },
+    "source": "مقدمة ابن الصلاح / نزهة النظر"
+  },
+  {
+    "id": "mawdu",
+    "category": "grades",
+    "ar": "الحديث الموضوع",
+    "fr": "Mawdu' (Inventé / Forgé)",
+    "en": "Mawdu' (Fabricated)",
+    "simple": {
+      "ar": "كذب مختلق منسوب زورًا إلى النبي ﷺ، يحرم نقله أو نشره إلا لبيان بطلانه وتحذير الناس منه.",
+      "fr": "Récit entièrement inventé et faussement attribué au Prophète ﷺ. Il est interdit de le diffuser sauf pour avertir qu'il est faux.",
+      "en": "A deliberate fabrication falsely attributed to the Prophet ﷺ; forbidden to transmit except to warn people against it."
+    },
+    "advanced": {
+      "ar": "الكذب المختلق المصنوع المنسوب إلى رسول الله ﷺ. يُعرف بإقرار واضعه، أو وجود كذاب معروف في سنده، أو قرائن قاطعة كالركاكة والمخالفة الصريحة للقرآن والتاريخ الثابت.",
+      "fr": "Identifié par l'aveu du faussaire, la présence d'un menteur avéré dans l'Isnad, ou des indices historiques/textuels impossibles. Des ouvrages entiers lui sont dédiés (Ibn al-Jawzi, Al-Shawkani).",
+      "en": "Detected via confession, known fabricators in the chain, or historical/textual impossibilities. Dedicated works catalog them (e.g. Ibn al-Jawzi, al-Shawkani)."
+    },
+    "source": "الموضوعات لابن الجوزي / نزهة النظر"
+  },
+  {
+    "id": "mutawatir",
+    "category": "transmission",
+    "ar": "الحديث المتواتر",
+    "fr": "Mutawatir (Transmis en masse)",
+    "en": "Mutawatir (Mass-Transmitted)",
+    "simple": {
+      "ar": "حديث رواه عدد كبير جدًا من الرواة في كل جيل يستحيل في العقل أن يتفقوا جميعًا على الكذب.",
+      "fr": "Hadith rapporté par un si grand nombre de rapporteurs indépendants à chaque génération qu'une collusion pour mentir est historiquement impossible.",
+      "en": "Transmitted by so many independent narrators at every generation that collusion upon falsehood is impossible."
+    },
+    "advanced": {
+      "ar": "ينقسم إلى متواتر لفظي (مثل حديث «من كذب علي متعمدًا») ومتواتر معنوي (مثل رفع اليدين في الدعاء أو المسح على الخفين)، ويفيد العلم اليقيني الضروري.",
+      "fr": "Divisé en Mutawatir verbal (même wording exact) et Mutawatir de sens (même idée attestée par des dizaines de récits distincts, ex. lever les mains en invocation). Produit une certitude absolue.",
+      "en": "Split into verbatim Mutawatir (e.g. 'Whoever lies upon me') and thematic Mutawatir; yields absolute epistemic certainty."
+    },
+    "source": "نزهة النظر لابن حجر"
+  },
+  {
+    "id": "ahad",
+    "category": "transmission",
+    "ar": "خبر الآحاد (مشهور / عزيز / غريب)",
+    "fr": "Ahad (Mashhur / Aziz / Gharib)",
+    "en": "Ahad (Mashhur / Aziz / Gharib)",
+    "simple": {
+      "ar": "ما لم يصل لعدد التواتر؛ فإن رواه واحد فقط في طبقة فهو «غريب»، واثنان «عزيز»، وثلاثة فأكثر «مشهور».",
+      "fr": "Tout hadith en deçà du seuil Mutawatir : transmis par 1 seul maillon à un niveau (Gharib), 2 (Aziz) ou 3+ (Mashhur). Attention : un Gharib peut être très authentique (comme Bukhari #1) !",
+      "en": "Reports below Mutawatir threshold: 1 narrator at a tier (Gharib), 2 (Aziz), or 3+ (Mashhur). Crucially, Gharib does NOT mean weak — Sahih al-Bukhari #1 is Gharib!"
+    },
+    "advanced": {
+      "ar": "الغرابة وصف لعدد الطرق ولا تستلزم الضعف، فحديث «إنما الأعمال بالنيات» غريب في ثلاث طبقات ومع ذلك هو أصح ما في الصحيحين.",
+      "fr": "Le nombre de voies est distinct de la fiabilité : « Les actes ne valent que par les intentions » est Gharib sur ses 3 premiers niveaux, tout en étant l'un des hadiths les plus authentiques de l'Islam.",
+      "en": "Singularity of chain describes count, not weakness; 'Actions are by intentions' is Gharib in its first links yet unanimously Sahih."
+    },
+    "source": "نزهة النظر لابن حجر"
+  },
+  {
+    "id": "madar",
+    "category": "chains",
+    "ar": "مدار الحديث",
+    "fr": "Madar (Nœud central / Common Link)",
+    "en": "Madar (Common Link / Pivot)",
+    "simple": {
+      "ar": "الراوي المحوري الذي تدور عليه كل طرق الحديث وتنطلق منه إلى بقية التلاميذ والكتب (مثل الزهري).",
+      "fr": "Le rapporteur pivot autour duquel convergent et divergent les différentes chaînes d'un même hadith (comme Ibn Shihab al-Zuhri).",
+      "en": "The pivotal narrator through whom multiple transmission routes of a Hadith converge and branch out (e.g., Ibn Shihab al-Zuhri)."
+    },
+    "advanced": {
+      "ar": "بدراسة مدار الحديث ومقارنة روايات تلاميذه (المتابعات) يكشف النقاد أي التلاميذ أتقن اللفظ وأيهم وهم أو خالف، وهو أساس علم العلل.",
+      "fr": "En comparant tous les élèves d'un même Madar, les critiques du Hadith identifient avec précision les variantes de texte et les erreurs isolées — cœur de la science des 'Ilal.",
+      "en": "Comparing all students branching from a Madar enables Hadith critics to isolate exact wording variations and pinpoint narrator slips."
+    },
+    "source": "شرح علل الترمذي لابن رجب"
+  },
+  {
+    "id": "jarh-tadil",
+    "category": "rijal",
+    "ar": "الجرح والتعديل",
+    "fr": "Al-Jarh wa at-Ta'dil (Critique des rapporteurs)",
+    "en": "Al-Jarh wa al-Ta'dil (Narrator Criticism)",
+    "simple": {
+      "ar": "العلم الذي يدرس سيرة كل راوٍ وصدقه وقوة ذاكرته لنعرف من يُقبل حديثه ومن يُرد.",
+      "fr": "La discipline biographique rigoureuse évaluant l'honnêteté, la piété et la précision mémorielle de chaque rapporteur.",
+      "en": "The biographical discipline evaluating the honesty, integrity, and memory precision of every narrator."
+    },
+    "advanced": {
+      "ar": "مراتب التعديل تبدأ بالصحابة ثم أوثق الناس، ثقة ثبت، ثقة، صدوق، مقبول؛ ومراتب الجرح: لين، ضعيف، متروك، متهم، كذاب (كما رتبها ابن حجر في التقريب).",
+      "fr": "Échelle codifiée par Ibn Hajar dans Taqrib al-Tahdhib : Compagnon → Thiqa Thabt → Thiqa → Saduq → Maqbul → Majhul → Da'if → Matruk → Kadhdhab.",
+      "en": "Systematized into 12 tiers by Ibn Hajar in Taqrib al-Tahdhib from Companions and Thiqa down to Da'if, Matruk, and fabricators."
+    },
+    "source": "تقريب التهذيب لابن حجر / الجرح والتعديل لابن أبي حاتم"
+  },
+  {
+    "id": "tabaqat",
+    "category": "rijal",
+    "ar": "الطبقات",
+    "fr": "Tabaqat (Générations de rapporteurs)",
+    "en": "Tabaqat (Generations of Narrators)",
+    "simple": {
+      "ar": "تقسيم الرواة إلى ١٢ طبقة زمنية من الصحابة إلى شيوخ الأئمة الستة للتأكد أن التلميذ عاصر شيخه.",
+      "fr": "Classement des rapporteurs en 12 générations chronologiques (des Compagnons aux maîtres des Six Imams) afin de vérifier s'ils ont réellement pu se rencontrer.",
+      "en": "Division of narrators into 12 chronological generations from the Companions to the teachers of the Six Imams to verify contemporaneous meeting."
+    },
+    "advanced": {
+      "ar": "قسم الحافظ ابن حجر رواة الكتب الستة إلى ١٢ طبقة في تقريب التهذيب: ١ الصحابة، ٢–٦ التابعون، ٧–٩ أتباع التابعين، ١٠–١٢ شيوخ الأئمة وتلاميذهم.",
+      "fr": "Système des 12 Tabaqat d'Ibn Hajar : 1 Compagnons, 2–6 Suivants (Tabi'un), 7–9 Successeurs des Suivants, 10–12 Maîtres directs des Six Imams.",
+      "en": "Ibn Hajar's 12-tier framework: 1 Companions, 2–6 Tabi'un, 7–9 Atba' al-Tabi'in, 10–12 Teachers of the Six Imams."
+    },
+    "source": "تقريب التهذيب لابن حجر"
+  },
+  {
+    "id": "mursal",
+    "category": "chains",
+    "ar": "الحديث المرسل",
+    "fr": "Mursal (Chaîne sautant le Compagnon)",
+    "en": "Mursal (Missing Companion Link)",
+    "simple": {
+      "ar": "أن يقول التابعي مباشرة: «قال رسول الله ﷺ» دون أن يذكر اسم الصحابي الذي سمع منه.",
+      "fr": "Lorsqu'un Suivant (Tabi'i), qui n'a pas rencontré le Prophète ﷺ, cite directement le Prophète ﷺ sans nommer le Compagnon intermédiaire.",
+      "en": "When a Tabi'i (second generation) quotes the Prophet ﷺ directly without naming the Companion intermediary."
+    },
+    "advanced": {
+      "ar": "ما سقط من آخر إسناده من بعد التابعي؛ وهو من أقسام المنقطع عند جمهور المحدثين، وخالف بعض الفقهاء في قبوله بشروط كالإمام أبي حنيفة ومالك.",
+      "fr": "Considéré comme une forme de rupture par la majorité des spécialistes du Hadith (Muslim, Shafi'i), car l'intermédiaire omis pourrait être un autre Tabi'i faible.",
+      "en": "Treated as disconnected by most Hadith critics because the omitted link might be another Tabi'i rather than a Companion."
+    },
+    "source": "مقدمة ابن الصلاح / نزهة النظر"
+  },
+  {
+    "id": "munqati",
+    "category": "chains",
+    "ar": "المنقطع والمعضل",
+    "fr": "Munqati' & Mu'dal (Chaîne interrompue)",
+    "en": "Munqati' & Mu'dal (Broken Chain)",
+    "simple": {
+      "ar": "سقوط راوٍ من وسط السند (منقطع)، أو سقوط راويين متتاليين فأكثر (معضل)، ويُكشف ذلك بفحص تواريخ الوفاة.",
+      "fr": "Rupture dans la chaîne : 1 maillon manquant au milieu (Munqati') ou 2+ maillons consécutifs manquants (Mu'dal), souvent détecté par les dates de décès !",
+      "en": "Discontinuity in the chain: 1 missing link (Munqati') or 2+ consecutive missing links (Mu'dal), often exposed by comparing death dates."
+    },
+    "advanced": {
+      "ar": "فحص تواريخ المولد والوفاة والرحلات الجغرافية للرواة من أهم أدوات المحدثين لكشف الانقطاع الخفي في الأسانيد.",
+      "fr": "La vérification croisée des dates de décès et des villes de résidence (Rihla) est l'arme principale des savants pour démasquer les ruptures cachées.",
+      "en": "Cross-checking birth/death dates and geographic travel (Rihla) is a primary tool to uncover hidden discontinuities."
+    },
+    "source": "نزهة النظر لابن حجر"
+  },
+  {
+    "id": "tadlis",
+    "category": "chains",
+    "ar": "التدليس والعنعنة",
+    "fr": "Tadlis (Dissimulation d'un maillon)",
+    "en": "Tadlis (Concealing an Intermediary)",
+    "simple": {
+      "ar": "أن يروي الراوي عمن لقيه بلفظ محتمل مثل «عن فلان» حديثًا لم يسمعه منه مباشرة بل بواسطة لم يذكرها.",
+      "fr": "Lorsqu'un rapporteur utilise une formule ambiguë (« d'après un tel ») pour un hadith qu'il n'a pas entendu directement de ce maître mais via un tiers omis.",
+      "en": "When a narrator uses ambiguous wording ('from so-and-so') for a report they did not hear directly from that teacher."
+    },
+    "advanced": {
+      "ar": "لذلك يشترط المحدثون تصريح المدلّس بالسماع («حدثنا»، «سمعت»)؛ وقد صنف ابن حجر المدلسين إلى خمس مراتب في «تعريف أهل التقديس».",
+      "fr": "Les savants exigent d'un Mudallis qu'il emploie une formule explicite d'audition (« il nous a rapporté », « j'ai entendu »). Ibn Hajar a classé les Mudallisin en 5 niveaux.",
+      "en": "Scholars require explicit audition terms ('haddathana', 'sami'tu') from narrators known for Tadlis."
+    },
+    "source": "تعريف أهل التقديس بمراتب الموصوفين بالتدليس لابن حجر"
+  },
+  {
+    "id": "shadh",
+    "category": "defects",
+    "ar": "الشاذ والمحفوظ",
+    "fr": "Shadh (Anomalie) & Mahfuz (Préservé)",
+    "en": "Shadh (Anomalous) & Mahfuz (Preserved)",
+    "simple": {
+      "ar": "أن يخالف الراوي المقبول من هو أوثق منه أو أكثر عددًا؛ فتكون روايته «شاذة» ورواية الأوثق «محفوظة».",
+      "fr": "Lorsqu'un rapporteur pourtant fiable contredit un rapporteur encore plus fiable ou un groupe majoritaire d'élèves du même maître.",
+      "en": "When an otherwise acceptable narrator contradicts someone more reliable or a larger group of fellow students."
+    },
+    "advanced": {
+      "ar": "وهنا تظهر أهمية «مقارنة الروايات» وجمع كل طرق الحديث حول المدار الواحد لاكتشاف التفرد المخالف.",
+      "fr": "D'où l'importance capitale de notre outil de comparaison des variantes autour d'un même Madar pour repérer les divergences de texte.",
+      "en": "This is why gathering and diffing parallel narrations around a single Common Link (Madar) is essential."
+    },
+    "source": "نزهة النظر لابن حجر"
+  },
+  {
+    "id": "illah",
+    "category": "defects",
+    "ar": "الحديث المعلّ (العلة الخفية)",
+    "fr": "Al-'Illah (Défaut subtil caché)",
+    "en": "Al-'Illah (Hidden Defect)",
+    "simple": {
+      "ar": "سبب خفي دقيق يقدح في صحة الحديث رغم أن ظاهره يبدو سليمًا، ولا يكتشفه إلا كبار الحفاظ بجمع الطرق.",
+      "fr": "Un défaut subtil qui affecte l'authenticité d'un hadith dont la chaîne semblait pourtant impeccable en apparence — sommet de l'expertise des maîtres du Hadith.",
+      "en": "A subtle, hidden flaw undermining a Hadith that outwardly looks authentic — discovered only by master critics comparing all routes."
+    },
+    "advanced": {
+      "ar": "أدق علوم الحديث وأشرفها؛ كأن يتبين بجمع الطرق أن الحديث موقوف على صحابي فوهم راوٍ ورفعه، أو أنه أُدخل حديث في حديث.",
+      "fr": "Sommet de la critique du Hadith : par exemple découvrir, en recoupant toutes les chaînes, qu'un récit était en réalité une parole de Compagnon (Mawquf) erronément élevée au Prophète ﷺ.",
+      "en": "The pinnacle of Hadith criticism—such as discovering via multi-chain collation that a Companion's saying was mistakenly attributed to the Prophet ﷺ."
+    },
+    "source": "العلل للدارقطني / شرح علل الترمذي لابن رجب"
+  },
+  {
+    "id": "marfu-mawquf-maqtu",
+    "category": "foundations",
+    "ar": "المرفوع والموقوف والمقطوع",
+    "fr": "Marfu' / Mawquf / Maqtu'",
+    "en": "Marfu' / Mawquf / Maqtu'",
+    "simple": {
+      "ar": "المرفوع: يُنسب للنبي ﷺ. الموقوف: قول أو فعل صحابي. المقطوع: قول أو فعل تابعي.",
+      "fr": "Marfu' : attribué au Prophète ﷺ. Mawquf : parole/acte d'un Compagnon. Maqtu' : parole/acte d'un Suivant (Tabi'i).",
+      "en": "Marfu': attributed to the Prophet ﷺ. Mawquf: saying/act of a Companion. Maqtu': saying/act of a Tabi'i."
+    },
+    "advanced": {
+      "ar": "التمييز بين هذه الثلاثة يمنع خلط أقوال السلف الصالح بالحديث النبوي (كما يحدث كثيرًا في مقولات مشهورة مثل «اعمل لدنياك...»).",
+      "fr": "Distinguer ces trois catégories évite de confondre une belle sagesse d'un Compagnon ou d'un Tabi'i avec un hadith prophétique.",
+      "en": "Distinguishing these three prevents misattributing wise statements of Companions or Tabi'un directly to the Prophet ﷺ."
+    },
+    "source": "نزهة النظر لابن حجر"
+  },
+  {
+    "id": "mutabaat-shawahid",
+    "category": "chains",
+    "ar": "المتابعات والشواهد",
+    "fr": "Mutaba'at & Shawahid (Corroborations)",
+    "en": "Mutaba'at & Shawahid (Corroborations)",
+    "simple": {
+      "ar": "طرق أخرى تؤيد الحديث: «المتابعة» عن نفس الصحابي، و«الشاهد» عن صحابي آخر بنفس المعنى.",
+      "fr": "Autres chaînes confirmant un hadith : Mutaba'ah (via le même Compagnon) et Shahid (via un autre Compagnon sur le même sens).",
+      "en": "Supporting routes confirming a report: Mutaba'ah (same Companion) and Shahid (another Companion conveying the same meaning)."
+    },
+    "advanced": {
+      "ar": "تستخدم المتابعات والشواهد في ترقية الحديث الحسن أو الضعيف اليسير (الاعتبار)، ولا تنفع في الحديث الموضوع أو شديد الضعف.",
+      "fr": "Permettent de renforcer un hadith légèrement faible (I'tibar), mais ne peuvent jamais réhabiliter un hadith inventé ou gravement faible.",
+      "en": "Used to elevate mildly weak reports through corroboration, though never capable of rescuing a fabricated report."
+    },
+    "source": "نزهة النظر لابن حجر"
+  },
+  {
+    "id": "rihla",
+    "category": "rijal",
+    "ar": "الرحلة في طلب الحديث",
+    "fr": "Ar-Rihla (Le voyage pour la science du Hadith)",
+    "en": "Al-Rihla (Travel in Pursuit of Hadith)",
+    "simple": {
+      "ar": "سفر العلماء آلاف الكيلومترات بين المدينة ومكة والكوفة والبصرة ودمشق ومصر وبغداد وخراسان للتحقق من حديث واحد مباشرة من شيخه.",
+      "fr": "Les voyages de milliers de kilomètres effectués par les savants (Médine, Koufa, Damas, Bagdad, Le Caire, Nishapur…) pour vérifier directement un hadith auprès de sa source.",
+      "en": "Scholars traveling thousands of kilometers across Medina, Kufa, Damascus, Baghdad, Egypt, and Khorasan to verify a single Hadith face-to-face."
+    },
+    "advanced": {
+      "ar": "كما رحل جابر بن عبد الله شهرًا كاملًا إلى الشام في حديث واحد، ورحل البخاري إلى الحجاز والشام ومصر والعراق وخراسان. وتُظهر خريطتنا الجغرافية هذه الشبكة الحضارية الفريدة.",
+      "fr": "Jabir ibn Abdillah voyagea un mois entier jusqu'au Cham pour un seul hadith, et Al-Bukhari parcourut tout le monde musulman. Notre carte Rihla visualise ce réseau historique unique.",
+      "en": "Jabir ibn 'Abdillah traveled a full month for one Hadith, and al-Bukhari crisscrossed the Islamic world—visualized directly in our Rihla Map."
+    },
+    "source": "الرحلة في طلب الحديث للخطيب البغدادي"
+  },
+  {
+    "id": "kunya-laqab",
+    "category": "rijal",
+    "ar": "الكنى والألقاب والمهمل",
+    "fr": "Kunya, Laqab & Désambiguïsation des noms",
+    "en": "Kunya, Laqab & Name Disambiguation",
+    "simple": {
+      "ar": "قد يُذكر الراوي الواحد باسمه أو بكنيته (مثل أبي هريرة = عبد الرحمن بن صخر، وأبي حفص = عمر بن الخطاب)، ومعرفة ذلك تمنع الظن أنهما راويان مختلفان.",
+      "fr": "Un même rapporteur peut apparaître sous son prénom, sa kunya (ex. Abu Hafs = Umar ibn al-Khattab ; Abu Hurayrah = Abd al-Rahman ibn Sakhr) ou sa nisba — d'où l'importance de la désambiguïsation.",
+      "en": "One narrator may be cited by name, kunya (e.g., Abu Hafs = 'Umar ibn al-Khattab), or nisba—essential for avoiding duplicate identities in graphs."
+    },
+    "advanced": {
+      "ar": "ألف العلماء كتبًا كاملة في الكنى والأسماء (كالبخاري ومسلم والدولابي) وفي المؤتلف والمختلف للتمييز الدقيق بين الرواة المتشابهين.",
+      "fr": "Des ouvrages entiers (Al-Kuna d'Al-Bukhari et Muslim) ont été composés pour identifier sans erreur les homonymes et surnoms dans les chaînes.",
+      "en": "Entire classical dictionaries (by al-Bukhari, Muslim, al-Dulabi) were dedicated to resolving kunyas and homonyms."
+    },
+    "source": "الكنى والأسماء للإمام مسلم / نزهة النظر"
+  }
+]
