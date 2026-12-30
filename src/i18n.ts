@@ -91,9 +91,10 @@ export const UI = {
   },
   tabs: {
     home: { ar: 'الرئيسية', fr: 'Accueil', en: 'Home' },
+    sirah: { ar: 'خطى النبي ﷺ', fr: 'Parcours ﷺ', en: 'Prophet ﷺ' },
     network: { ar: 'الشبكة', fr: 'Réseau', en: 'Network' },
-    books: { ar: 'الكتب والمدار', fr: 'Livres', en: 'Books' },
-    rihla: { ar: 'الرحلة', fr: 'Rihla', en: 'Rihla Map' },
+    books: { ar: 'الكتب', fr: 'Livres', en: 'Books' },
+    rihla: { ar: 'الرحلة', fr: 'Rihla', en: 'Rihla' },
     verify: { ar: 'تحقق', fr: 'Vérifier', en: 'Verify' },
     rijal: { ar: 'الرجال', fr: 'Rijal', en: 'Rijal' },
     learn: { ar: 'تعلّم', fr: 'Quiz', en: 'Learn' },

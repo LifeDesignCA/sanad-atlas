@@ -91,13 +91,13 @@ export const SourcesView: React.FC<Props> = ({ lang, stats, byId, onSelectNarrat
           </div>
 
           <div className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)] p-4 text-xs leading-relaxed">
-            <h3 className="text-sm font-bold text-[var(--text-primary)]">3. Classical Verification & Mustalah References</h3>
+            <h3 className="text-sm font-bold text-[var(--text-primary)]">3. Al-Quran Cloud (Uthmani + Hamidullah + Sahih Intl) & Asbab al-Nuzul</h3>
             <p className="mt-1.5 text-[var(--text-secondary)]">
               {lang === 'ar'
-                ? 'المصطلحات وأقوال النقاد في الأحاديث المنتشرة مستندة إلى: نزهة النظر وتقريب التهذيب لابن حجر، مقدمة ابن الصلاح، الموضوعات لابن الجوزي والصغاني، الفوائد المجموعة للشوكاني، المقاصد الحسنة للسخاوي، كشف الخفاء للعجلوني.'
+                ? 'النص القرآني بالرسم العثماني والترجمتان الفرنسية (حميد الله) والإنجليزية (صحيح إنترناشيونال) مستمدة آليًا من api.alquran.cloud (تجنبًا لأي خطأ كتابي)، مع ربطها بأسباب النزول (الواحدي، السيوطي، ابن كثير) والسيرة وصحيح البخاري.'
                 : lang === 'fr'
-                  ? 'Glossaire et fiches de vérification appuyés sur les références classiques : Nuzhat al-Nazar & Taqrib (Ibn Hajar), Muqaddimat Ibn al-Salah, Al-Mawdu’at (Ibn al-Jawzi & Al-Saghani), Al-Fawa’id al-Majmu’ah (Al-Shawkani), Al-Maqasid al-Hasanah (Al-Sakhawi), Kashf al-Khafa (Al-Ajluni).'
-                  : 'Terminology and viral-hadith verdicts anchored to classical manuals: Nuzhat al-Nazar & Taqrib (Ibn Hajar), Muqaddimat Ibn al-Salah, Al-Mawdu’at (Ibn al-Jawzi & Al-Saghani), Al-Fawa’id al-Majmu’ah (Al-Shawkani), Al-Maqasid al-Hasanah (Al-Sakhawi), and Kashf al-Khafa (Al-Ajluni).'}
+                  ? 'Versets coraniques extraits programmatiquement en graphie Uthmani (Tanzil) + traductions française (Hamidullah) et anglaise (Sahih International) via api.alquran.cloud, reliés aux ouvrages classiques d’Asbab al-Nuzul (Al-Wahidi, Al-Suyuti, Ibn Kathir) et à Sahih al-Bukhari.'
+                  : 'Quranic verses fetched programmatically in Tanzil Uthmani Arabic + French (Hamidullah) + English (Sahih International) via api.alquran.cloud, paired with classical Asbab al-Nuzul references (al-Wahidi, al-Suyuti, Ibn Kathir) and Sahih al-Bukhari.'}
             </p>
           </div>
 

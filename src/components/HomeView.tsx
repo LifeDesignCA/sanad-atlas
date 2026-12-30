@@ -56,6 +56,21 @@ export const HomeView: React.FC<Props> = ({
     desc: Record<Lang, string>;
   }[] = [
     {
+      tab: 'sirah',
+      icon: <Sparkles className="h-5 w-5" />,
+      accent: '#F5D076',
+      title: {
+        ar: 'على خطى النبي ﷺ — مسار الوحي والقرآن',
+        fr: 'Sur les Traces du Prophète ﷺ (Coran & Nuzul)',
+        en: 'Footsteps of the Prophet ﷺ (Quran & Nuzul)',
+      },
+      desc: {
+        ar: 'اتبع السيرة النبوية بالترتيب الزمني من غار حراء إلى حجة الوداع مع الآيات النازلة وأسباب النزول والأحاديث الصحيحة وترتيب ١١٤ سورة.',
+        fr: 'Suivez les 23 années de révélation en ordre chronologique depuis Hira : versets révélés, Asbab al-Nuzul, Hadiths de Bukhari et les 114 sourates.',
+        en: 'Walk chronologically through 23 years of Revelation from Cave Hira: verbatim Quran verses, Asbab al-Nuzul, Sahih al-Bukhari Hadiths & all 114 Surahs.',
+      },
+    },
+    {
       tab: 'network',
       icon: <Network className="h-5 w-5" />,
       accent: '#E6B84C',
@@ -177,6 +192,12 @@ export const HomeView: React.FC<Props> = ({
             {/* Quick Start Actions */}
             <div className="mt-4 flex flex-wrap gap-2">
               <button
+                onClick={() => onNavigate('sirah')}
+                className="rounded-lg border border-[var(--accent-gold)] bg-[var(--accent-gold)]/15 px-3 py-1.5 text-xs font-bold text-[var(--accent-gold)] transition hover:bg-[var(--accent-gold)]/25"
+              >
+                🌙 {lang === 'ar' ? 'على خطى النبي ﷺ (٢٣ عامًا من الوحي)' : lang === 'fr' ? 'Sur les Traces du Prophète ﷺ (Révélation & Nuzul)' : 'In the Footsteps of the Prophet ﷺ (23 Yrs)'}
+              </button>
+              <button
                 onClick={() => onNavigate('books')}
                 className="rounded-lg border border-[var(--border-gold)] bg-[var(--bg-elevated)] px-3 py-1.5 text-xs font-medium text-[var(--accent-gold)] transition hover:bg-[var(--bg-subtle)]"
               >
@@ -187,12 +208,6 @@ export const HomeView: React.FC<Props> = ({
                 className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-3 py-1.5 text-xs font-medium text-[var(--text-primary)] transition hover:border-[var(--border-gold)]"
               >
                 🛡️ {UI.demoVerify[lang]}
-              </button>
-              <button
-                onClick={() => onNavigate('network')}
-                className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-3 py-1.5 text-xs font-medium text-[var(--text-primary)] transition hover:border-[var(--border-gold)]"
-              >
-                🕸️ {UI.demoNetwork[lang]}
               </button>
             </div>
           </div>

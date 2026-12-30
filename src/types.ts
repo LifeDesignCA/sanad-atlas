@@ -3,6 +3,7 @@ export type Theme = 'astrolabe' | 'parchment' | 'emerald';
 export type ComplexityMode = 'simple' | 'advanced';
 export type TabId =
   | 'home'
+  | 'sirah'
   | 'network'
   | 'books'
   | 'rihla'
@@ -186,4 +187,51 @@ export interface LiveHadith {
   text: string;
   grades?: { name: string; grade: string }[];
   reference?: { book: number; hadith: number };
+}
+
+export interface QuranVerseItem {
+  surah: number;
+  ayah: number;
+  surahAr: string;
+  surahEn: string;
+  surahFr: string;
+  ar: string;
+  fr: string;
+  en: string;
+}
+
+export interface SirahMilestone {
+  step: number;
+  id: string;
+  phase: 'meccan_early' | 'meccan_trials' | 'hijrah' | 'medinan_build' | 'medinan_triumph';
+  yearCe: string;
+  yearHijri: TrilingualText;
+  location: TrilingualText;
+  lat: number;
+  lng: number;
+  title: TrilingualText;
+  summary: TrilingualText;
+  asbabNuzul: TrilingualText;
+  asbabSources: string;
+  lesson: TrilingualText;
+  companionIds: number[];
+  verses: QuranVerseItem[];
+  hadith: {
+    book: string;
+    number: number;
+    ar: string;
+    fr: string;
+    en: string;
+  };
+}
+
+export interface ChronologicalSurah {
+  revOrder: number;
+  number: number;
+  ar: string;
+  en: string;
+  enMeaning: string;
+  frMeaning: string;
+  ayahs: number;
+  period: 'meccan' | 'medinan';
 }

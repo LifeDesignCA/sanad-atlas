@@ -13,12 +13,14 @@ import {
   Moon,
   Network,
   Palette,
+  ScrollText,
   ShieldCheck,
   Sun,
   Users,
   X,
 } from 'lucide-react';
 import type {
+  ChronologicalSurah,
   CityInfo,
   ComplexityMode,
   CuratedShowcase,
@@ -28,12 +30,14 @@ import type {
   Narrator,
   NawawiHadith,
   QuizQuestion,
+  SirahMilestone,
   TabId,
   Theme,
   WeakHadithEntry,
 } from './types';
 import { GITHUB_REPO_URL, UI } from './i18n';
 import { HomeView } from './components/HomeView';
+import { SirahJourneyView } from './components/SirahJourneyView';
 import { NetworkGraphView } from './components/NetworkGraphView';
 import { BooksExplorerView } from './components/BooksExplorerView';
 import { RihlaMapView } from './components/RihlaMapView';
@@ -62,6 +66,8 @@ export function App() {
   const [weakList, setWeakList] = useState<WeakHadithEntry[]>([]);
   const [mustalah, setMustalah] = useState<MustalahTerm[]>([]);
   const [quiz, setQuiz] = useState<QuizQuestion[]>([]);
+  const [sirahMilestones, setSirahMilestones] = useState<SirahMilestone[]>([]);
+  const [chronSurahs, setChronSurahs] = useState<ChronologicalSurah[]>([]);
 
   // Shared interactive states
   const [selectedNarrator, setSelectedNarrator] = useState<Narrator | null>(null);
@@ -92,8 +98,10 @@ export function App() {
       fetch(`${base}weak_fabricated.json`).then((r) => r.json()),
       fetch(`${base}mustalah.json`).then((r) => r.json()),
       fetch(`${base}quiz.json`).then((r) => r.json()),
+      fetch(`${base}sirah_journey.json`).then((r) => r.json()),
+      fetch(`${base}quran_chronology.json`).then((r) => r.json()),
     ])
-      .then(([nar, cit, st, naw, cur, wk, mus, qz]) => {
+      .then(([nar, cit, st, naw, cur, wk, mus, qz, sirah, qchron]) => {
         setNarrators(nar as Narrator[]);
         setCities(cit as CityInfo[]);
         setStats(st as DatasetStats);
@@ -102,6 +110,8 @@ export function App() {
         setWeakList(wk as WeakHadithEntry[]);
         setMustalah(mus as MustalahTerm[]);
         setQuiz(qz as QuizQuestion[]);
+        setSirahMilestones(sirah as SirahMilestone[]);
+        setChronSurahs(qchron as ChronologicalSurah[]);
       })
       .catch((err) => {
         console.error(err);
@@ -147,6 +157,7 @@ export function App() {
 
   const navItems: { id: TabId; icon: React.ReactNode }[] = [
     { id: 'home', icon: <Home className="h-4 w-4" /> },
+    { id: 'sirah', icon: <ScrollText className="h-4 w-4" /> },
     { id: 'network', icon: <Network className="h-4 w-4" /> },
     { id: 'books', icon: <BookOpen className="h-4 w-4" /> },
     { id: 'rihla', icon: <Compass className="h-4 w-4" /> },
@@ -282,7 +293,7 @@ export function App() {
               ) : (
                 <Moon className="h-3.5 w-3.5 text-[var(--accent-gold)]" />
               )}
-              <span className="hidden lg:inline">{UI.themes[theme][lang]}</span>
+              <span className="hidden 2xl:inline">{UI.themes[theme][lang]}</span>
             </button>
 
             {/* Mobile Hamburger */}
@@ -371,6 +382,15 @@ export function App() {
                 byId={byId}
                 onNavigate={setTab}
                 onQuickSearch={handleQuickSearch}
+                onSelectNarrator={setSelectedNarrator}
+              />
+            )}
+            {tab === 'sirah' && (
+              <SirahJourneyView
+                lang={lang}
+                milestones={sirahMilestones}
+                surahs={chronSurahs}
+                byId={byId}
                 onSelectNarrator={setSelectedNarrator}
               />
             )}
